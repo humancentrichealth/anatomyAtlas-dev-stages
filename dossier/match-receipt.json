@@ -1,0 +1,3253 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2",
+  "handoff_bytes": 92304,
+  "handoff_sha256": "f44c3d5bcd0503c4e1d7e9b213f6c7dc0879eab4f470cc79fb7a48dc4027fc3c",
+  "checked_at": "2026-11-29T12:47:08.947014+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\author.py",
+      "bytes": 78992,
+      "sha256": "885c7f68b4dd4c57a9e7b796af42b04c17725c22969525489885f30952435e8a",
+      "claimed": "885c7f68b4dd4c57a9e7b796af42b04c17725c22969525489885f30952435e8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\geometry.py",
+      "bytes": 7006,
+      "sha256": "29b1ce8b4bbf22106632643d87c23ec8bc601d29bd8518116302b88f2eb73db0",
+      "claimed": "29b1ce8b4bbf22106632643d87c23ec8bc601d29bd8518116302b88f2eb73db0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\human-carnegie-cs01-cs23-and-fetal-ga09-ga40-chronological-morphometric-reference-series-skl2.10d",
+      "bytes": 506048,
+      "sha256": "2c47c1076badb470cae14591c71848568cf67c8f8427226cc5214a67e518dfc0",
+      "claimed": "2c47c1076badb470cae14591c71848568cf67c8f8427226cc5214a67e518dfc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\human-carnegie-cs01-cs23-and-fetal-ga09-ga40-chronological-morphometric-reference-series-skl2.sdfb",
+      "bytes": 397504,
+      "sha256": "d0d7d20bd8c735615a6fd2299169fcfe16924c06190f2d0fe4ccf8dce03679de",
+      "claimed": "d0d7d20bd8c735615a6fd2299169fcfe16924c06190f2d0fe4ccf8dce03679de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\human-carnegie-cs01-cs23-and-fetal-ga09-ga40-chronological-morphometric-reference-series-skl2.hmc",
+      "bytes": 82601974,
+      "sha256": "eb7062d020337e0b4a13d4a7c146f422bd61cfb4a017254648de83d805d0c166",
+      "claimed": "eb7062d020337e0b4a13d4a7c146f422bd61cfb4a017254648de83d805d0c166"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\human-carnegie-cs01-cs23-and-fetal-ga09-ga40-chronological-morphometric-reference-series-skl2.hmc",
+      "bytes": 82601974,
+      "sha256": "eb7062d020337e0b4a13d4a7c146f422bd61cfb4a017254648de83d805d0c166",
+      "claimed": "eb7062d020337e0b4a13d4a7c146f422bd61cfb4a017254648de83d805d0c166"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\verification.json",
+      "bytes": 246901,
+      "sha256": "c19b2c09ae3feeb561b9af006875a67690db37b0a02218ab0634dc340f076231",
+      "claimed": "c19b2c09ae3feeb561b9af006875a67690db37b0a02218ab0634dc340f076231"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\semantic-parity.json",
+      "bytes": 46926,
+      "sha256": "b6752857e3303ffac97ee26b7290c0eb4b6108ad6b4121bad1d27065ed1211d3",
+      "claimed": "b6752857e3303ffac97ee26b7290c0eb4b6108ad6b4121bad1d27065ed1211d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\hmc-member-sha256.json",
+      "bytes": 39042,
+      "sha256": "5d32adcdbfe213a62d885006991392237386f42377fc376a14a9f66f7c305811",
+      "claimed": "5d32adcdbfe213a62d885006991392237386f42377fc376a14a9f66f7c305811"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native-model-validation.json",
+      "bytes": 4268,
+      "sha256": "4734487120b9d51218ebd444d6e39586a98082e88fe866cbc3776be363e742a5",
+      "claimed": "4734487120b9d51218ebd444d6e39586a98082e88fe866cbc3776be363e742a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\model-parameter-ledger.json",
+      "bytes": 4580,
+      "sha256": "79fa81eab69ecc24da4747cc75835eb2c3ec7319075db73c8300266510980ff5",
+      "claimed": "79fa81eab69ecc24da4747cc75835eb2c3ec7319075db73c8300266510980ff5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\canonical-verify.log",
+      "bytes": 43533,
+      "sha256": "fdcd719b05c1e079331e07ac6433ff92c870009969a01a632af7875da7812f55",
+      "claimed": "fdcd719b05c1e079331e07ac6433ff92c870009969a01a632af7875da7812f55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\canonical-reopen.log",
+      "bytes": 613,
+      "sha256": "f0c398f8aa80bb4e0d84d66429adafbdd5216a2378ca3ea27e714048e5feb510",
+      "claimed": "f0c398f8aa80bb4e0d84d66429adafbdd5216a2378ca3ea27e714048e5feb510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\canonical-preview.log",
+      "bytes": 120,
+      "sha256": "cb3fb439923fd0664e598caa7fe408cc9bac0d1df598d550d3fb2dbd3ad42e34",
+      "claimed": "cb3fb439923fd0664e598caa7fe408cc9bac0d1df598d550d3fb2dbd3ad42e34"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\authoring\\repair-neural56-lateral-refine.vibe",
+      "bytes": 63585,
+      "sha256": "ea7ea4b31be5ed87cbbb3caabdcedd4e8684669ce3b0459bb07505ff4dd48936",
+      "claimed": "ea7ea4b31be5ed87cbbb3caabdcedd4e8684669ce3b0459bb07505ff4dd48936"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\author.py",
+      "bytes": 83768,
+      "sha256": "a83a596f1d9c5b0aa2eb9e7d076d6f40e341fe7b06384d3c69161f1416c7424e",
+      "claimed": "a83a596f1d9c5b0aa2eb9e7d076d6f40e341fe7b06384d3c69161f1416c7424e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\dev-growth-allometry-r1\\author.py",
+      "bytes": 74337,
+      "sha256": "4331dfca4824119930a192df354c05257dda2a64b9cd86f79838031d2303206d",
+      "claimed": "4331dfca4824119930a192df354c05257dda2a64b9cd86f79838031d2303206d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\element.n3",
+      "bytes": 65187,
+      "sha256": "68988cf7876513d752da54c586796da461394e6b9763b74625d6b07e307779dd",
+      "claimed": "68988cf7876513d752da54c586796da461394e6b9763b74625d6b07e307779dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\element.q42",
+      "bytes": 35023,
+      "sha256": "93cad6b94430e0d9ee2bbcd6416208db909a8696fe86070ea6f4138aeda4752f",
+      "claimed": "93cad6b94430e0d9ee2bbcd6416208db909a8696fe86070ea6f4138aeda4752f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\human-carnegie-cs01-cs23-and-fetal-ga09-ga40-chronological-morphometric-reference-series-skl2.q42",
+      "bytes": 35023,
+      "sha256": "4ef8ab1b0f3be4cb51cbee3dbecc34a4ce5e9dca42bd221ed16752114fb442a7",
+      "claimed": "4ef8ab1b0f3be4cb51cbee3dbecc34a4ce5e9dca42bd221ed16752114fb442a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\element.shacl.ttl",
+      "bytes": 1715,
+      "sha256": "4a293ecee9c3c8e8a3b51e8025b1832a73932ea4c95f666d583b12243be6b11b",
+      "claimed": "4a293ecee9c3c8e8a3b51e8025b1832a73932ea4c95f666d583b12243be6b11b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\element.shex",
+      "bytes": 508,
+      "sha256": "56977cc3f54ad92725c35a70e6bd91a64ffd72f32530ca5e22a861392a5c6a7b",
+      "claimed": "56977cc3f54ad92725c35a70e6bd91a64ffd72f32530ca5e22a861392a5c6a7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\partonomy-rules.n3",
+      "bytes": 708,
+      "sha256": "25d218c8635841ecfbcdcbf09f4c353cafaf9f565153f30c8ba678b0c9bf80ee",
+      "claimed": "25d218c8635841ecfbcdcbf09f4c353cafaf9f565153f30c8ba678b0c9bf80ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\rights\\authorship.n3",
+      "bytes": 786,
+      "sha256": "e9cfbf9f1e03b2a56ffd6dcb2d4419608353980571873fc759fb0a4cfa9ecada",
+      "claimed": "e9cfbf9f1e03b2a56ffd6dcb2d4419608353980571873fc759fb0a4cfa9ecada"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\manifest.q42.yaml",
+      "bytes": 4159,
+      "sha256": "9602bf938a7a48c01a481c0f8a10ce998715e0ffb099128212f1c078c3ea7b46",
+      "claimed": "9602bf938a7a48c01a481c0f8a10ce998715e0ffb099128212f1c078c3ea7b46"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\species.md",
+      "bytes": 2801,
+      "sha256": "6a01a8b264fd704e13d3fa448359f4ab1341e87443bca0441170e37c1de1788f",
+      "claimed": "6a01a8b264fd704e13d3fa448359f4ab1341e87443bca0441170e37c1de1788f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\chronological-stage-plate.svg",
+      "bytes": 333348,
+      "sha256": "48b6b7a01bee162db4bbbe145381f071932b29328347475a3edc2c45e6b13d84",
+      "claimed": "48b6b7a01bee162db4bbbe145381f071932b29328347475a3edc2c45e6b13d84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\chronology-binding.json",
+      "bytes": 113693,
+      "sha256": "4815f798f598aba661d55957235774ee717e07c4da416f48ce9af8a1cf5ed706",
+      "claimed": "4815f798f598aba661d55957235774ee717e07c4da416f48ce9af8a1cf5ed706"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\exact-coronal-control.json",
+      "bytes": 209680,
+      "sha256": "8cb142187c08b7a5de7496675442953cc6376db82fedf444b233f58fa3d5053b",
+      "claimed": "8cb142187c08b7a5de7496675442953cc6376db82fedf444b233f58fa3d5053b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\registered-section-figure.svg",
+      "bytes": 32592,
+      "sha256": "05dcda8fd0c15ebbaf2b177685f24ee875b18effcc4304ab7d16370ed634e731",
+      "claimed": "05dcda8fd0c15ebbaf2b177685f24ee875b18effcc4304ab7d16370ed634e731"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 4159,
+      "sha256": "9602bf938a7a48c01a481c0f8a10ce998715e0ffb099128212f1c078c3ea7b46",
+      "claimed": "9602bf938a7a48c01a481c0f8a10ce998715e0ffb099128212f1c078c3ea7b46"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\pre-rig-primary.10d",
+      "bytes": 502400,
+      "sha256": "e7d5086aaaff40bb74ad39466a301f652ebbac38e1ac25bf21e76a92011597d8",
+      "claimed": "e7d5086aaaff40bb74ad39466a301f652ebbac38e1ac25bf21e76a92011597d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\species.md",
+      "bytes": 2801,
+      "sha256": "6a01a8b264fd704e13d3fa448359f4ab1341e87443bca0441170e37c1de1788f",
+      "claimed": "6a01a8b264fd704e13d3fa448359f4ab1341e87443bca0441170e37c1de1788f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\authoring\\14-22.vibe",
+      "bytes": 416931,
+      "sha256": "2a1ffed0ed7d022ecadb7942b2e14219e4e739a72e35840d3251f69303585007",
+      "claimed": "2a1ffed0ed7d022ecadb7942b2e14219e4e739a72e35840d3251f69303585007"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\authoring\\23-31.vibe",
+      "bytes": 434508,
+      "sha256": "e19ed14b357bde89fb2e2dbcd95a84a0e022577e8a685b953565ea8246d1df5c",
+      "claimed": "e19ed14b357bde89fb2e2dbcd95a84a0e022577e8a685b953565ea8246d1df5c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\authoring\\32-40.vibe",
+      "bytes": 432407,
+      "sha256": "d923ab8c7623c23521d23a300de416e18f1ca19d4388c0d755ba8ef52d956adc",
+      "claimed": "d923ab8c7623c23521d23a300de416e18f1ca19d4388c0d755ba8ef52d956adc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\authoring\\9-13.vibe",
+      "bytes": 163242,
+      "sha256": "37d5b18406929f8c88f521a8d1b74d75972b3a98db5ed61388c1881150f189f4",
+      "claimed": "37d5b18406929f8c88f521a8d1b74d75972b3a98db5ed61388c1881150f189f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\authoring\\axial.vibe",
+      "bytes": 279280,
+      "sha256": "fc29666e1755ff6e59b100f2a7d554468effd3d73aab08d1e806bed6d119e51a",
+      "claimed": "fc29666e1755ff6e59b100f2a7d554468effd3d73aab08d1e806bed6d119e51a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\authoring\\coelom.vibe",
+      "bytes": 60103,
+      "sha256": "734ce046480d4e2ea52b35a89869c8ff9d2907e57c746d7fd21bc5e3710d792f",
+      "claimed": "734ce046480d4e2ea52b35a89869c8ff9d2907e57c746d7fd21bc5e3710d792f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\authoring\\interpolation.vibe",
+      "bytes": 109066,
+      "sha256": "6a2b7f50b5bce13cb08fbade80115eef4b492a938687d0f1638b8d9cd0022a43",
+      "claimed": "6a2b7f50b5bce13cb08fbade80115eef4b492a938687d0f1638b8d9cd0022a43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\authoring\\middle.vibe",
+      "bytes": 1046560,
+      "sha256": "06f34171b4cfdd46f0c9af74a2a14775fb87f890127dd5d817396c0e5a02fef3",
+      "claimed": "06f34171b4cfdd46f0c9af74a2a14775fb87f890127dd5d817396c0e5a02fef3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\authoring\\neural.vibe",
+      "bytes": 63628,
+      "sha256": "f7f1ce51430d5e8294ece6f5ed8314237624a9d3e795bb67c3fcc3afde73aa5b",
+      "claimed": "f7f1ce51430d5e8294ece6f5ed8314237624a9d3e795bb67c3fcc3afde73aa5b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\authoring\\probe.vibe",
+      "bytes": 59909,
+      "sha256": "b178c8d24c4da9997a3809290ce58078115f7cf12d6fdee905db1d9a6a69ea15",
+      "claimed": "b178c8d24c4da9997a3809290ce58078115f7cf12d6fdee905db1d9a6a69ea15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga14-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "38a94cf960af2ad2af7d9ffbfdbfc8ab3e5f2accb7af13626f0185145db1223c",
+      "claimed": "38a94cf960af2ad2af7d9ffbfdbfc8ab3e5f2accb7af13626f0185145db1223c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga15-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "87fe39467567accbc902581895e806a3869a76f08cd3ed88152625ad1e4d1933",
+      "claimed": "87fe39467567accbc902581895e806a3869a76f08cd3ed88152625ad1e4d1933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga16-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "45044d4d2192b47a0051a13bb27c21fc33e74d9e1be476d1cb084e73b24cb869",
+      "claimed": "45044d4d2192b47a0051a13bb27c21fc33e74d9e1be476d1cb084e73b24cb869"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga17-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "90cd550451f109016d3bf5941707c10c0ba775be90e34f68edb6b806a75ce970",
+      "claimed": "90cd550451f109016d3bf5941707c10c0ba775be90e34f68edb6b806a75ce970"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga18-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "a930e7dd91bab6290de727307dee12daf936f8afb686d8eb3df11f721710cd86",
+      "claimed": "a930e7dd91bab6290de727307dee12daf936f8afb686d8eb3df11f721710cd86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga19-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "7fc76b74b7cd632f2be8bb196e47bf2ca9743c6fb1e22cb911e78ae979b58e3e",
+      "claimed": "7fc76b74b7cd632f2be8bb196e47bf2ca9743c6fb1e22cb911e78ae979b58e3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga20-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "17f277f01be67f65008a4d70c6193517b1b1c7f36a740cc87691ad01a396950e",
+      "claimed": "17f277f01be67f65008a4d70c6193517b1b1c7f36a740cc87691ad01a396950e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga21-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "775ddd0dec5a7cb9b20e233e5c8bee9e29c8971091a63bb86d8ad1789fb02b51",
+      "claimed": "775ddd0dec5a7cb9b20e233e5c8bee9e29c8971091a63bb86d8ad1789fb02b51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga22-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "1145936f8ca91432f64ec270801cd53686fa02e764116a1cf8d6515b9b445f18",
+      "claimed": "1145936f8ca91432f64ec270801cd53686fa02e764116a1cf8d6515b9b445f18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga23-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "ffd344f8d6c2864b346de8b16e012b0ce0abd6511f5365276799dcf83c3fcd9d",
+      "claimed": "ffd344f8d6c2864b346de8b16e012b0ce0abd6511f5365276799dcf83c3fcd9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga24-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "4f0fadb225afcb97723cc49ba3490256584892e5b820ff10272d166b9b8b3a38",
+      "claimed": "4f0fadb225afcb97723cc49ba3490256584892e5b820ff10272d166b9b8b3a38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga25-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "d3915b05703c978f5884e831e2273786f7b7734c6c67b24a7cc6fdc700b20d0b",
+      "claimed": "d3915b05703c978f5884e831e2273786f7b7734c6c67b24a7cc6fdc700b20d0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga26-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "3d2fc41b4ca91a7444b2a069de392b3611a033505f475828937cd821e4fdf9a9",
+      "claimed": "3d2fc41b4ca91a7444b2a069de392b3611a033505f475828937cd821e4fdf9a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga27-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "d70c314fb0efbd20c890433ea3c7685ed748bb1632a176a2114f7c3a324f5860",
+      "claimed": "d70c314fb0efbd20c890433ea3c7685ed748bb1632a176a2114f7c3a324f5860"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga28-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "530987d457b1831645745c3b024328b86836f12c31b1d7efb1b27cdbf0dd3ad6",
+      "claimed": "530987d457b1831645745c3b024328b86836f12c31b1d7efb1b27cdbf0dd3ad6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga29-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "947bc907f1987dbab898a62141eb21371b5c7e230f3590c1059de54686b87432",
+      "claimed": "947bc907f1987dbab898a62141eb21371b5c7e230f3590c1059de54686b87432"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga30-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "29eecc4d22b136da842fed53a5ff3d869582d12209a434541128d1a6ae4d9088",
+      "claimed": "29eecc4d22b136da842fed53a5ff3d869582d12209a434541128d1a6ae4d9088"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga31-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "977f7c5ad8cd0b511bba5a1be334161eebbab555f447bd8ba322e46afcf94ac8",
+      "claimed": "977f7c5ad8cd0b511bba5a1be334161eebbab555f447bd8ba322e46afcf94ac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga32-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "fc4df624a71ec51336900b598ffcc84f6d531e94752a16d12efb4eff86526840",
+      "claimed": "fc4df624a71ec51336900b598ffcc84f6d531e94752a16d12efb4eff86526840"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga33-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "d70c84badc54fa8891d146c0d476db85054f698a140f35cffb0aa61ce67aa6fc",
+      "claimed": "d70c84badc54fa8891d146c0d476db85054f698a140f35cffb0aa61ce67aa6fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga34-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "5a14d1d7b9a418bae62a48acc3cd3bb9b1bd3a5c0aa2a05947a1ce3c38d5ed77",
+      "claimed": "5a14d1d7b9a418bae62a48acc3cd3bb9b1bd3a5c0aa2a05947a1ce3c38d5ed77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga35-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "fbeb5a45523c40edebef38cd9e43e26870e30ecb86156bb27ec4ff9d090ba4ea",
+      "claimed": "fbeb5a45523c40edebef38cd9e43e26870e30ecb86156bb27ec4ff9d090ba4ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga36-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "5505be31782dee97f08efa80aa9b09023bfa2a4cf9b34e5b5d404185108d0334",
+      "claimed": "5505be31782dee97f08efa80aa9b09023bfa2a4cf9b34e5b5d404185108d0334"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga37-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "4cd0d80485b52a6f299727728053d3c9036edd8e1c0f9572f87675bef0eed22d",
+      "claimed": "4cd0d80485b52a6f299727728053d3c9036edd8e1c0f9572f87675bef0eed22d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga38-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "a623305ea4d266822fb178db437d28de2a476d8733718dde189a0d780f72527f",
+      "claimed": "a623305ea4d266822fb178db437d28de2a476d8733718dde189a0d780f72527f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga39-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "c7df219c7b232c523bca942f58b88c526710993765eda1008aecd5c595ea4438",
+      "claimed": "c7df219c7b232c523bca942f58b88c526710993765eda1008aecd5c595ea4438"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\biometry\\ga40-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "70b591430f73e90efe71363d8dfed52391dffad49d317262ad1953f9d86cd56f",
+      "claimed": "70b591430f73e90efe71363d8dfed52391dffad49d317262ad1953f9d86cd56f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\cut-sources\\cs12-axial-segmentation.10d",
+      "bytes": 656768,
+      "sha256": "10213f8a127d650091e71835b8baf021c6f014664095c132d03273a72d84e31c",
+      "claimed": "10213f8a127d650091e71835b8baf021c6f014664095c132d03273a72d84e31c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\cut-sources\\cs12-axial-segmentation.sdfb",
+      "bytes": 502336,
+      "sha256": "86688b7483efecc75cc8025798ea4cf77f8171e7326dd0e9ad1d6f756d7c9881",
+      "claimed": "86688b7483efecc75cc8025798ea4cf77f8171e7326dd0e9ad1d6f756d7c9881"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\cut-sources\\developmental-neural-axis-reference-lumen.10d",
+      "bytes": 502400,
+      "sha256": "e7d5086aaaff40bb74ad39466a301f652ebbac38e1ac25bf21e76a92011597d8",
+      "claimed": "e7d5086aaaff40bb74ad39466a301f652ebbac38e1ac25bf21e76a92011597d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\cut-sources\\developmental-neural-axis-reference-lumen.sdfb",
+      "bytes": 397504,
+      "sha256": "d0d7d20bd8c735615a6fd2299169fcfe16924c06190f2d0fe4ccf8dce03679de",
+      "claimed": "d0d7d20bd8c735615a6fd2299169fcfe16924c06190f2d0fe4ccf8dce03679de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\cut-sources\\developmental-visceral-coelomic-reference-lumen.10d",
+      "bytes": 736256,
+      "sha256": "eca12fe99f4bfccda5b4ef9873ae971d84466c92478549867f408fe441cb577e",
+      "claimed": "eca12fe99f4bfccda5b4ef9873ae971d84466c92478549867f408fe441cb577e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\cut-sources\\developmental-visceral-coelomic-reference-lumen.sdfb",
+      "bytes": 631360,
+      "sha256": "06ec58dee475763ec4c2bf8078df82ba24f2de99e6b695f9a0784be2368631a3",
+      "claimed": "06ec58dee475763ec4c2bf8078df82ba24f2de99e6b695f9a0784be2368631a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\dissection\\centrum-2.10d",
+      "bytes": 10112,
+      "sha256": "fcb939196b858b8a23c5a130b340948e792722b46e0f4f5d7744aa52f1edb35b",
+      "claimed": "fcb939196b858b8a23c5a130b340948e792722b46e0f4f5d7744aa52f1edb35b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\dissection\\cs12-neural-channel-cast.10d",
+      "bytes": 15296,
+      "sha256": "6e51498fb7b9c18f9556505cd844c5b4f5d064ed8bc67c4bf89698a219b55db6",
+      "claimed": "6e51498fb7b9c18f9556505cd844c5b4f5d064ed8bc67c4bf89698a219b55db6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\dissection\\cs12-paraxial-structure.10d",
+      "bytes": 153408,
+      "sha256": "186663d32ddfa74359499e9a6af5906e254b5758bd0ddc9cf33f56e1d96ab256",
+      "claimed": "186663d32ddfa74359499e9a6af5906e254b5758bd0ddc9cf33f56e1d96ab256"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\dissection\\cs23-neural-axis-cast.10d",
+      "bytes": 23104,
+      "sha256": "ea21d2e87aa0b363e7122e1c6a0f2ba5451abb290269c4566b36badb7317be3f",
+      "claimed": "ea21d2e87aa0b363e7122e1c6a0f2ba5451abb290269c4566b36badb7317be3f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\dissection\\cs23-pericardial-coelomic-cast.10d",
+      "bytes": 26368,
+      "sha256": "dcee844e8b543b344a45031c8daa75fb236daed2d31a3f1549b22f838f8fd3f7",
+      "claimed": "dcee844e8b543b344a45031c8daa75fb236daed2d31a3f1549b22f838f8fd3f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\dissection\\cs23-reference-envelope.10d",
+      "bytes": 103872,
+      "sha256": "9ad0071f1f66fc7dbf12601bfaa268d40bfb33f6c09735176add29ce4bfb9917",
+      "claimed": "9ad0071f1f66fc7dbf12601bfaa268d40bfb33f6c09735176add29ce4bfb9917"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\dissection\\fetal-vertebral-cartilage-comparison.10d",
+      "bytes": 288192,
+      "sha256": "c335cd82b271bb4a9ed733dc58b9fcd49e122bff66673a0d06e7789ccbd5e620",
+      "claimed": "c335cd82b271bb4a9ed733dc58b9fcd49e122bff66673a0d06e7789ccbd5e620"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\dissection\\left-neural-arch-2.10d",
+      "bytes": 10176,
+      "sha256": "af19b4527f7816d0366c4b1b8cc919ad5970a2c4bbe452b5bcc3146a6423e95d",
+      "claimed": "af19b4527f7816d0366c4b1b8cc919ad5970a2c4bbe452b5bcc3146a6423e95d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\dissection\\right-neural-arch-2.10d",
+      "bytes": 10176,
+      "sha256": "ccf773a46918dfb71a16b0e1c6ce59a0a5e048e0a242681afd0b9c812388f45e",
+      "claimed": "ccf773a46918dfb71a16b0e1c6ce59a0a5e048e0a242681afd0b9c812388f45e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\interpolation\\ga14p5.10d",
+      "bytes": 38272,
+      "sha256": "6e7d3becbee67cc05a0396c57f8ac665deb268e60801b22342217558a45658a7",
+      "claimed": "6e7d3becbee67cc05a0396c57f8ac665deb268e60801b22342217558a45658a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\interpolation\\ga24p5.10d",
+      "bytes": 45824,
+      "sha256": "06e6ebe4576e5ae80db167c4ef70133f90597a4297642805c9f6470f26a52491",
+      "claimed": "06e6ebe4576e5ae80db167c4ef70133f90597a4297642805c9f6470f26a52491"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\interpolation\\ga38p5.10d",
+      "bytes": 44736,
+      "sha256": "4486d9b98d64d22957d5a8629490a7939c4a2a1ac8efa9194f195fbe872e65c9",
+      "claimed": "4486d9b98d64d22957d5a8629490a7939c4a2a1ac8efa9194f195fbe872e65c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga12-ductus-route-cast.10d",
+      "bytes": 28096,
+      "sha256": "7fc6d277358fe6ce6af6897bc36b48277abc1d045a4de3e6e73d70e563305535",
+      "claimed": "7fc6d277358fe6ce6af6897bc36b48277abc1d045a4de3e6e73d70e563305535"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga12-renal-calyceal-cast.10d",
+      "bytes": 164224,
+      "sha256": "9309b7d1c32153355d59de4a111c428e47dfd6a15347cd81e3e1571e54cd6fbf",
+      "claimed": "9309b7d1c32153355d59de4a111c428e47dfd6a15347cd81e3e1571e54cd6fbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga12-viscera.10d",
+      "bytes": 187968,
+      "sha256": "78917ad2b46d298bf95501a08824b59a24f2d2d1a60267b4c50f7a536623b6ba",
+      "claimed": "78917ad2b46d298bf95501a08824b59a24f2d2d1a60267b4c50f7a536623b6ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga14-allometry.10d",
+      "bytes": 441792,
+      "sha256": "f7d566f66f39d26e1fd62313e8d7de1e3af575684d64b58bb338676f6696913c",
+      "claimed": "f7d566f66f39d26e1fd62313e8d7de1e3af575684d64b58bb338676f6696913c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga14-ductus-route-cast.10d",
+      "bytes": 28096,
+      "sha256": "37cdeb5f1e5cd715812516590ed9babe6ea17192884019359f87a77d00d86f37",
+      "claimed": "37cdeb5f1e5cd715812516590ed9babe6ea17192884019359f87a77d00d86f37"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga14-renal-calyceal-cast.10d",
+      "bytes": 164224,
+      "sha256": "5a3e9ef5e932d8929840b55b89bea0a559b2f2389b2f3f845bde56b8ee65ae21",
+      "claimed": "5a3e9ef5e932d8929840b55b89bea0a559b2f2389b2f3f845bde56b8ee65ae21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga14-viscera.10d",
+      "bytes": 193280,
+      "sha256": "bbde299f4cbdf8c73c2a9aa6d5f6cac2e83756324ee38d75ceb6bb17d4fb5d69",
+      "claimed": "bbde299f4cbdf8c73c2a9aa6d5f6cac2e83756324ee38d75ceb6bb17d4fb5d69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga16-ductus-route-cast.10d",
+      "bytes": 28096,
+      "sha256": "5f809751ef5963b0ea6b3ae4b1c7b89127161eb55bc4bc5147e1a3863d477117",
+      "claimed": "5f809751ef5963b0ea6b3ae4b1c7b89127161eb55bc4bc5147e1a3863d477117"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga16-renal-calyceal-cast.10d",
+      "bytes": 164224,
+      "sha256": "3deb1e2a2dcf35721db858d424b8d3fe35f0ef15a354fb28a01404fbdc80788d",
+      "claimed": "3deb1e2a2dcf35721db858d424b8d3fe35f0ef15a354fb28a01404fbdc80788d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga16-viscera.10d",
+      "bytes": 198016,
+      "sha256": "b899557e55b2cb945434f2b067b7256015d2d7996dbbf69bfa1a6c3a8bdd4eca",
+      "claimed": "b899557e55b2cb945434f2b067b7256015d2d7996dbbf69bfa1a6c3a8bdd4eca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga24-allometry.10d",
+      "bytes": 470016,
+      "sha256": "8117b4df35b1cb0c56412803571a72d3a5a82c1563e962f1f6c052e2950d4c64",
+      "claimed": "8117b4df35b1cb0c56412803571a72d3a5a82c1563e962f1f6c052e2950d4c64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\ga38-allometry.10d",
+      "bytes": 478784,
+      "sha256": "64eb374595c8841353cb5ed0dffd9fb0cca73175af199659bcdeb6c2fb873499",
+      "claimed": "64eb374595c8841353cb5ed0dffd9fb0cca73175af199659bcdeb6c2fb873499"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\review\\chronological-stage-plate.svg",
+      "bytes": 333348,
+      "sha256": "48b6b7a01bee162db4bbbe145381f071932b29328347475a3edc2c45e6b13d84",
+      "claimed": "48b6b7a01bee162db4bbbe145381f071932b29328347475a3edc2c45e6b13d84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\review\\chronology-binding.json",
+      "bytes": 113693,
+      "sha256": "4815f798f598aba661d55957235774ee717e07c4da416f48ce9af8a1cf5ed706",
+      "claimed": "4815f798f598aba661d55957235774ee717e07c4da416f48ce9af8a1cf5ed706"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\review\\exact-coronal-control.json",
+      "bytes": 209680,
+      "sha256": "8cb142187c08b7a5de7496675442953cc6376db82fedf444b233f58fa3d5053b",
+      "claimed": "8cb142187c08b7a5de7496675442953cc6376db82fedf444b233f58fa3d5053b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\review\\registered-section-figure.svg",
+      "bytes": 32592,
+      "sha256": "05dcda8fd0c15ebbaf2b177685f24ee875b18effcc4304ab7d16370ed634e731",
+      "claimed": "05dcda8fd0c15ebbaf2b177685f24ee875b18effcc4304ab7d16370ed634e731"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 786,
+      "sha256": "e9cfbf9f1e03b2a56ffd6dcb2d4419608353980571873fc759fb0a4cfa9ecada",
+      "claimed": "e9cfbf9f1e03b2a56ffd6dcb2d4419608353980571873fc759fb0a4cfa9ecada"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\sections\\axial-somite-to-vertebral-scale.json",
+      "bytes": 1291,
+      "sha256": "cd7ca3349f0a1c68f008a61524550e5c2b91778a2cb2f342b9a42078b57248ac",
+      "claimed": "cd7ca3349f0a1c68f008a61524550e5c2b91778a2cb2f342b9a42078b57248ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\sections\\coronal-coelomic-partition-oblique-cs23.json",
+      "bytes": 1296,
+      "sha256": "88ae616b6f92344bedeb40ed60578b9a4ecf8ce7afc946db143fb91f166e68c5",
+      "claimed": "88ae616b6f92344bedeb40ed60578b9a4ecf8ce7afc946db143fb91f166e68c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\sections\\midsagittal-crown-rump-chronology.json",
+      "bytes": 1268,
+      "sha256": "7795f7dcade40cb41e7d3ddeae182fc90b97f2936a7c496ff7497b6025812948",
+      "claimed": "7795f7dcade40cb41e7d3ddeae182fc90b97f2936a7c496ff7497b6025812948"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\semantics\\element.n3",
+      "bytes": 65187,
+      "sha256": "68988cf7876513d752da54c586796da461394e6b9763b74625d6b07e307779dd",
+      "claimed": "68988cf7876513d752da54c586796da461394e6b9763b74625d6b07e307779dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\semantics\\element.q42",
+      "bytes": 35023,
+      "sha256": "93cad6b94430e0d9ee2bbcd6416208db909a8696fe86070ea6f4138aeda4752f",
+      "claimed": "93cad6b94430e0d9ee2bbcd6416208db909a8696fe86070ea6f4138aeda4752f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\semantics\\element.shacl.ttl",
+      "bytes": 1715,
+      "sha256": "4a293ecee9c3c8e8a3b51e8025b1832a73932ea4c95f666d583b12243be6b11b",
+      "claimed": "4a293ecee9c3c8e8a3b51e8025b1832a73932ea4c95f666d583b12243be6b11b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\semantics\\element.shex",
+      "bytes": 508,
+      "sha256": "56977cc3f54ad92725c35a70e6bd91a64ffd72f32530ca5e22a861392a5c6a7b",
+      "claimed": "56977cc3f54ad92725c35a70e6bd91a64ffd72f32530ca5e22a861392a5c6a7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\semantics\\human-carnegie-cs01-cs23-and-fetal-ga09-ga40-chronological-morphometric-reference-series-skl2.q42",
+      "bytes": 35023,
+      "sha256": "4ef8ab1b0f3be4cb51cbee3dbecc34a4ce5e9dca42bd221ed16752114fb442a7",
+      "claimed": "4ef8ab1b0f3be4cb51cbee3dbecc34a4ce5e9dca42bd221ed16752114fb442a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\semantics\\partonomy-rules.n3",
+      "bytes": 708,
+      "sha256": "25d218c8635841ecfbcdcbf09f4c353cafaf9f565153f30c8ba678b0c9bf80ee",
+      "claimed": "25d218c8635841ecfbcdcbf09f4c353cafaf9f565153f30c8ba678b0c9bf80ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs01.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0",
+      "claimed": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs02.10d",
+      "bytes": 82624,
+      "sha256": "098293b4c5b7f2ea8690cbd3b9ea20daac6c2b3d87ca3c1868f5232e32a24b57",
+      "claimed": "098293b4c5b7f2ea8690cbd3b9ea20daac6c2b3d87ca3c1868f5232e32a24b57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs03.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1",
+      "claimed": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs04.10d",
+      "bytes": 95616,
+      "sha256": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709",
+      "claimed": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs05.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532",
+      "claimed": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs06.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09",
+      "claimed": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs07.10d",
+      "bytes": 141056,
+      "sha256": "36a5a7d27a281d0e075900eed490174476dbbdc963ecb76cc09cafaae783de8a",
+      "claimed": "36a5a7d27a281d0e075900eed490174476dbbdc963ecb76cc09cafaae783de8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs08.10d",
+      "bytes": 141056,
+      "sha256": "c9a7d49ce7332420b3c18ecc2f193f09d3621855a51646ac0f0cafe07941012c",
+      "claimed": "c9a7d49ce7332420b3c18ecc2f193f09d3621855a51646ac0f0cafe07941012c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs09.10d",
+      "bytes": 141056,
+      "sha256": "3d3a7ac5381647771cc9f1c3fdccff3d22120b8bbfdb44f74ebcc703b1f840e3",
+      "claimed": "3d3a7ac5381647771cc9f1c3fdccff3d22120b8bbfdb44f74ebcc703b1f840e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs10.10d",
+      "bytes": 141056,
+      "sha256": "f597beb642aca64cdc545cfdd073b494efe8fbe1d6dad34d81eefbf4c891f638",
+      "claimed": "f597beb642aca64cdc545cfdd073b494efe8fbe1d6dad34d81eefbf4c891f638"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs11.10d",
+      "bytes": 141056,
+      "sha256": "6ab4ea07682075780fc69b74f01846929e01a09bc64df6d39f92d66fc777031e",
+      "claimed": "6ab4ea07682075780fc69b74f01846929e01a09bc64df6d39f92d66fc777031e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs12.10d",
+      "bytes": 141056,
+      "sha256": "65f3c440ee83ae2b24fcfb00e9482bce4a581578a70465a6f073f1a63fb8e940",
+      "claimed": "65f3c440ee83ae2b24fcfb00e9482bce4a581578a70465a6f073f1a63fb8e940"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs13.10d",
+      "bytes": 141056,
+      "sha256": "77a1d240d84f72b9f80981dac15969c67d737cb3d318cc91c8f22e14c10d3104",
+      "claimed": "77a1d240d84f72b9f80981dac15969c67d737cb3d318cc91c8f22e14c10d3104"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs14.10d",
+      "bytes": 875648,
+      "sha256": "68cd478b5991da3df8e5bd157da12e066d6c1c9fa4b34843ebb57c716f7fd07b",
+      "claimed": "68cd478b5991da3df8e5bd157da12e066d6c1c9fa4b34843ebb57c716f7fd07b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs15.10d",
+      "bytes": 875648,
+      "sha256": "bf3194cfe10d22015ce6217d2f7a3ba1a53370d1e79c6dec24834bfaf82bb49a",
+      "claimed": "bf3194cfe10d22015ce6217d2f7a3ba1a53370d1e79c6dec24834bfaf82bb49a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs16.10d",
+      "bytes": 875648,
+      "sha256": "68568cfbe89abb6e8903cb67fc859d11804240381bd289c7aff5745379ae1aad",
+      "claimed": "68568cfbe89abb6e8903cb67fc859d11804240381bd289c7aff5745379ae1aad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs17.10d",
+      "bytes": 875648,
+      "sha256": "0d5136f8237e487f045b06c982df1bb0938a1ceb81bdf171c5415096db991ffb",
+      "claimed": "0d5136f8237e487f045b06c982df1bb0938a1ceb81bdf171c5415096db991ffb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs18.10d",
+      "bytes": 875648,
+      "sha256": "b9cc6702d3102f2a898841f9fcd83bc9ca6fcd761fb20e3ac22296122303af39",
+      "claimed": "b9cc6702d3102f2a898841f9fcd83bc9ca6fcd761fb20e3ac22296122303af39"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs19.10d",
+      "bytes": 875648,
+      "sha256": "233f0c25f99233ece4932fbe0d0127fbcd002ea0b772773c547e9915b77805d4",
+      "claimed": "233f0c25f99233ece4932fbe0d0127fbcd002ea0b772773c547e9915b77805d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs20.10d",
+      "bytes": 875648,
+      "sha256": "eb266c29024b2e4c9e66007e667d2890087787ca1fcac2d714fa84342b725b63",
+      "claimed": "eb266c29024b2e4c9e66007e667d2890087787ca1fcac2d714fa84342b725b63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs21.10d",
+      "bytes": 875648,
+      "sha256": "78155e53eada2d03d141e17b5c12063a69b970c546e2800f34071c3589b0337f",
+      "claimed": "78155e53eada2d03d141e17b5c12063a69b970c546e2800f34071c3589b0337f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs22.10d",
+      "bytes": 875648,
+      "sha256": "6636fe76ef0bd7f280f1e6ff551ab0f6166360b1f307cd86974337928fb6cc1b",
+      "claimed": "6636fe76ef0bd7f280f1e6ff551ab0f6166360b1f307cd86974337928fb6cc1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\cs23.10d",
+      "bytes": 103872,
+      "sha256": "9ad0071f1f66fc7dbf12601bfaa268d40bfb33f6c09735176add29ce4bfb9917",
+      "claimed": "9ad0071f1f66fc7dbf12601bfaa268d40bfb33f6c09735176add29ce4bfb9917"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga09.10d",
+      "bytes": 32192,
+      "sha256": "0677272dab7ac7c132709704784730aa9297c7b568754bcc464ca6a171de3c8b",
+      "claimed": "0677272dab7ac7c132709704784730aa9297c7b568754bcc464ca6a171de3c8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga10.10d",
+      "bytes": 32192,
+      "sha256": "8f44c2dddf279a9486e6c7b733ef12b938d66e260f219c35269c1c0259ff44a4",
+      "claimed": "8f44c2dddf279a9486e6c7b733ef12b938d66e260f219c35269c1c0259ff44a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga11.10d",
+      "bytes": 32192,
+      "sha256": "5a2def67cc55c261cf0d5d3a5a16b86ae73b5700b4756078bd8590c5e71fe28a",
+      "claimed": "5a2def67cc55c261cf0d5d3a5a16b86ae73b5700b4756078bd8590c5e71fe28a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga12.10d",
+      "bytes": 32192,
+      "sha256": "bd6e466362802e6e8ac74019c79068eb0866c748604dc31b360cfe53055d4e3e",
+      "claimed": "bd6e466362802e6e8ac74019c79068eb0866c748604dc31b360cfe53055d4e3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga13.10d",
+      "bytes": 32192,
+      "sha256": "28fa7a24687fd3823f625f5571fa61a8a9ba210aa5d4a57decec5d40117a20f1",
+      "claimed": "28fa7a24687fd3823f625f5571fa61a8a9ba210aa5d4a57decec5d40117a20f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga14.10d",
+      "bytes": 38272,
+      "sha256": "3e11430fccf6d59bff61e4dcb67fca432cab060f9f755b86147f67866c35df10",
+      "claimed": "3e11430fccf6d59bff61e4dcb67fca432cab060f9f755b86147f67866c35df10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga15.10d",
+      "bytes": 38272,
+      "sha256": "f433443ea779d61ffd4e554dfba82a5592a667f2090f0e23e1b3f2e2e99c6fc2",
+      "claimed": "f433443ea779d61ffd4e554dfba82a5592a667f2090f0e23e1b3f2e2e99c6fc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga16.10d",
+      "bytes": 38272,
+      "sha256": "6993b7aff32e6113ad3b94a07c8ebd9d7e0e4c231536cd1071622120d67dd6bd",
+      "claimed": "6993b7aff32e6113ad3b94a07c8ebd9d7e0e4c231536cd1071622120d67dd6bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga17.10d",
+      "bytes": 38272,
+      "sha256": "70dfec1b0e192264a64b6f872ff690ad5df95f25db691c78e60baf68e6c00958",
+      "claimed": "70dfec1b0e192264a64b6f872ff690ad5df95f25db691c78e60baf68e6c00958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga18.10d",
+      "bytes": 40704,
+      "sha256": "90124760a4173391f350dd44f025795ca0946b8e63bb44e9dce68362d0388453",
+      "claimed": "90124760a4173391f350dd44f025795ca0946b8e63bb44e9dce68362d0388453"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga19.10d",
+      "bytes": 43968,
+      "sha256": "74c83721f349d41f6a33f307a717ee05878afdcdc0268e53b4be3d11a6c6f13f",
+      "claimed": "74c83721f349d41f6a33f307a717ee05878afdcdc0268e53b4be3d11a6c6f13f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga20.10d",
+      "bytes": 47424,
+      "sha256": "491cb28bc48d5fede3909ae019f352492d4286a8eda1897be2dcac09efb0e95f",
+      "claimed": "491cb28bc48d5fede3909ae019f352492d4286a8eda1897be2dcac09efb0e95f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga21.10d",
+      "bytes": 50432,
+      "sha256": "733630937161dbe8b462353dc230ecb78cb94da27d12b41bec5099d9d860abf1",
+      "claimed": "733630937161dbe8b462353dc230ecb78cb94da27d12b41bec5099d9d860abf1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga22.10d",
+      "bytes": 48768,
+      "sha256": "c09f411c1a711ec69aa311d65fa4e2d69b5b8a209b932c923b30fa6ff2f339b0",
+      "claimed": "c09f411c1a711ec69aa311d65fa4e2d69b5b8a209b932c923b30fa6ff2f339b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga23.10d",
+      "bytes": 47168,
+      "sha256": "3253a5295635baa654c1c99dd550aefec1fe0de3ac492c1928610e6f8590563e",
+      "claimed": "3253a5295635baa654c1c99dd550aefec1fe0de3ac492c1928610e6f8590563e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga24.10d",
+      "bytes": 45824,
+      "sha256": "77171c740f0601206345bc7319ad1558f5597512676f50165fa6e9dee31f1440",
+      "claimed": "77171c740f0601206345bc7319ad1558f5597512676f50165fa6e9dee31f1440"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga25.10d",
+      "bytes": 45568,
+      "sha256": "4c1c2b4c82c9eed705661c54666dd225c198e5fba362ec42579abcaf35ce4376",
+      "claimed": "4c1c2b4c82c9eed705661c54666dd225c198e5fba362ec42579abcaf35ce4376"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga26.10d",
+      "bytes": 44992,
+      "sha256": "5e1baabd65e987ca5ff973b1ffc7af7c03a90bb1bbc381739ed2a8d0cabb283c",
+      "claimed": "5e1baabd65e987ca5ff973b1ffc7af7c03a90bb1bbc381739ed2a8d0cabb283c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga27.10d",
+      "bytes": 45312,
+      "sha256": "2ac1412945c2e12b2cdb6535ea59a1f9bf700c86bc7db65e1019bc152d9972ac",
+      "claimed": "2ac1412945c2e12b2cdb6535ea59a1f9bf700c86bc7db65e1019bc152d9972ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga28.10d",
+      "bytes": 44992,
+      "sha256": "e0e8fcd1ce1fd5fa918e524738dbef26d807ed3cdd3107badd02f3f25bd1baed",
+      "claimed": "e0e8fcd1ce1fd5fa918e524738dbef26d807ed3cdd3107badd02f3f25bd1baed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga29.10d",
+      "bytes": 44992,
+      "sha256": "87d18b1be83a2f6a3150c04949a15da65b3637215c8465ee8c7eaae5c384d98e",
+      "claimed": "87d18b1be83a2f6a3150c04949a15da65b3637215c8465ee8c7eaae5c384d98e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga30.10d",
+      "bytes": 44736,
+      "sha256": "2d4caa03015744445dc9c2d33f17212093d1e5113645375177e2fedfb9edd72a",
+      "claimed": "2d4caa03015744445dc9c2d33f17212093d1e5113645375177e2fedfb9edd72a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga31.10d",
+      "bytes": 44736,
+      "sha256": "8e8250f4ddb3c8a3887bdc586e050776d9d155f7083e4ebab35751bce0d7b09f",
+      "claimed": "8e8250f4ddb3c8a3887bdc586e050776d9d155f7083e4ebab35751bce0d7b09f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga32.10d",
+      "bytes": 44736,
+      "sha256": "d7ec925f6752269844f69191ec1e4413d1c8b35990ddb6def331abb41eccfb72",
+      "claimed": "d7ec925f6752269844f69191ec1e4413d1c8b35990ddb6def331abb41eccfb72"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga33.10d",
+      "bytes": 44480,
+      "sha256": "3572985b9cdd3bcfc03ac0eb5b2425c5c1b7958b4ba1a9cdf4eb9796edb9f92e",
+      "claimed": "3572985b9cdd3bcfc03ac0eb5b2425c5c1b7958b4ba1a9cdf4eb9796edb9f92e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga34.10d",
+      "bytes": 44480,
+      "sha256": "9bf70d8edab5fe3faad6964c8b9717d88a32c2f78e46d17e1541968f2784ef60",
+      "claimed": "9bf70d8edab5fe3faad6964c8b9717d88a32c2f78e46d17e1541968f2784ef60"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga35.10d",
+      "bytes": 44736,
+      "sha256": "025507c9caf77cbffae3c64cb8081d62dee9f572f4ce96bca87a156c253c101f",
+      "claimed": "025507c9caf77cbffae3c64cb8081d62dee9f572f4ce96bca87a156c253c101f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga36.10d",
+      "bytes": 44736,
+      "sha256": "457123f7e540854be2bc3538cddb5eb8d7e0e3454d3fa996f4367cd091cfb400",
+      "claimed": "457123f7e540854be2bc3538cddb5eb8d7e0e3454d3fa996f4367cd091cfb400"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga37.10d",
+      "bytes": 44736,
+      "sha256": "e93b04f4ad835c5accdc02f0683699685cb45bed6061ccb6b06f2c40eeb01fa3",
+      "claimed": "e93b04f4ad835c5accdc02f0683699685cb45bed6061ccb6b06f2c40eeb01fa3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga38.10d",
+      "bytes": 44736,
+      "sha256": "2d32d18d0df40644f1a14ef79a532af7b29eb1d02e938e805e51e0301cfccfae",
+      "claimed": "2d32d18d0df40644f1a14ef79a532af7b29eb1d02e938e805e51e0301cfccfae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga39.10d",
+      "bytes": 44736,
+      "sha256": "7f01cab11a6e77c65e65726b1ab7687f2405bb7853ea0c56ca55c50e8997861c",
+      "claimed": "7f01cab11a6e77c65e65726b1ab7687f2405bb7853ea0c56ca55c50e8997861c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\stages\\ga40.10d",
+      "bytes": 44736,
+      "sha256": "b4b1cd7aa5ad03817c377d703a970ffcf883d965497fc5fa4d21008b9a401676",
+      "claimed": "b4b1cd7aa5ad03817c377d703a970ffcf883d965497fc5fa4d21008b9a401676"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs14\\body.10d",
+      "bytes": 875648,
+      "sha256": "68cd478b5991da3df8e5bd157da12e066d6c1c9fa4b34843ebb57c716f7fd07b",
+      "claimed": "68cd478b5991da3df8e5bd157da12e066d6c1c9fa4b34843ebb57c716f7fd07b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs14\\heart.10d",
+      "bytes": 174016,
+      "sha256": "ec301591307e6afa8d75dd9a2ccbaf98cc43c0715e20561ac4c9ec9b0ba5907a",
+      "claimed": "ec301591307e6afa8d75dd9a2ccbaf98cc43c0715e20561ac4c9ec9b0ba5907a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs14\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "19da8d239222e3a7b995c72a8cc4a7dad2f3d733c9f137daa8de3053096e3bcf",
+      "claimed": "19da8d239222e3a7b995c72a8cc4a7dad2f3d733c9f137daa8de3053096e3bcf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs15\\body.10d",
+      "bytes": 875648,
+      "sha256": "bf3194cfe10d22015ce6217d2f7a3ba1a53370d1e79c6dec24834bfaf82bb49a",
+      "claimed": "bf3194cfe10d22015ce6217d2f7a3ba1a53370d1e79c6dec24834bfaf82bb49a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs15\\heart.10d",
+      "bytes": 174016,
+      "sha256": "fe24a17483c2b900f2c8dbb58218f2fcda1c8deddb041d16f3b2d84687c66bcc",
+      "claimed": "fe24a17483c2b900f2c8dbb58218f2fcda1c8deddb041d16f3b2d84687c66bcc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs15\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "156edfa577a6d931a4a43c683ea60388f9f3afa0bad4d44a7b31fd0d7dfe3fb3",
+      "claimed": "156edfa577a6d931a4a43c683ea60388f9f3afa0bad4d44a7b31fd0d7dfe3fb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs16\\body.10d",
+      "bytes": 875648,
+      "sha256": "68568cfbe89abb6e8903cb67fc859d11804240381bd289c7aff5745379ae1aad",
+      "claimed": "68568cfbe89abb6e8903cb67fc859d11804240381bd289c7aff5745379ae1aad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs16\\heart.10d",
+      "bytes": 174016,
+      "sha256": "2d530d7c006abe1643f537f6888a1289d595190e544b3c170e1bbd33b896a6a4",
+      "claimed": "2d530d7c006abe1643f537f6888a1289d595190e544b3c170e1bbd33b896a6a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs16\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "6317ce2b32946f1519c161aa9567de0b1d6dded2f52710c65a6784b34dc60625",
+      "claimed": "6317ce2b32946f1519c161aa9567de0b1d6dded2f52710c65a6784b34dc60625"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs17\\body.10d",
+      "bytes": 875648,
+      "sha256": "0d5136f8237e487f045b06c982df1bb0938a1ceb81bdf171c5415096db991ffb",
+      "claimed": "0d5136f8237e487f045b06c982df1bb0938a1ceb81bdf171c5415096db991ffb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs17\\heart.10d",
+      "bytes": 174016,
+      "sha256": "b54c6accdf8b3a149f0398c1e029772e0ceecaf2b2437deb01876646cd603343",
+      "claimed": "b54c6accdf8b3a149f0398c1e029772e0ceecaf2b2437deb01876646cd603343"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs17\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "5d2c115e108bc1887abe90781e347095f90c2fdec9108545bf3acaeda11f5697",
+      "claimed": "5d2c115e108bc1887abe90781e347095f90c2fdec9108545bf3acaeda11f5697"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs18\\body.10d",
+      "bytes": 875648,
+      "sha256": "b9cc6702d3102f2a898841f9fcd83bc9ca6fcd761fb20e3ac22296122303af39",
+      "claimed": "b9cc6702d3102f2a898841f9fcd83bc9ca6fcd761fb20e3ac22296122303af39"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs18\\heart.10d",
+      "bytes": 174016,
+      "sha256": "9a81ad92c471a751b411a7b80659f6c03c85f15fb2279c87d3b7c6d4dc0961cc",
+      "claimed": "9a81ad92c471a751b411a7b80659f6c03c85f15fb2279c87d3b7c6d4dc0961cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs18\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "49c04f5316481c35467498144d01129a28da53f2f86c862f9f9ae06d1ab5d377",
+      "claimed": "49c04f5316481c35467498144d01129a28da53f2f86c862f9f9ae06d1ab5d377"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs19\\body.10d",
+      "bytes": 875648,
+      "sha256": "233f0c25f99233ece4932fbe0d0127fbcd002ea0b772773c547e9915b77805d4",
+      "claimed": "233f0c25f99233ece4932fbe0d0127fbcd002ea0b772773c547e9915b77805d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs19\\heart.10d",
+      "bytes": 174016,
+      "sha256": "96e89f1efc251e694b5a9ccc7911a0971678fe3b6b586490b065dbd8a4b4e8a1",
+      "claimed": "96e89f1efc251e694b5a9ccc7911a0971678fe3b6b586490b065dbd8a4b4e8a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs19\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "4b83d6fae5c377406709a73db5dce6b43f587ee285826b85615497303cace9a7",
+      "claimed": "4b83d6fae5c377406709a73db5dce6b43f587ee285826b85615497303cace9a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs19\\right-lower-limb.10d",
+      "bytes": 445632,
+      "sha256": "03fb97e8c1d092282079d88d6535524b236da82229d618a96767096c98f5f08f",
+      "claimed": "03fb97e8c1d092282079d88d6535524b236da82229d618a96767096c98f5f08f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs19\\right-upper-limb.10d",
+      "bytes": 445632,
+      "sha256": "824718b7bda7eb58513bc1c9307f015e26daee1d84206c7ed8e09866557ea5dd",
+      "claimed": "824718b7bda7eb58513bc1c9307f015e26daee1d84206c7ed8e09866557ea5dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs20\\body.10d",
+      "bytes": 875648,
+      "sha256": "eb266c29024b2e4c9e66007e667d2890087787ca1fcac2d714fa84342b725b63",
+      "claimed": "eb266c29024b2e4c9e66007e667d2890087787ca1fcac2d714fa84342b725b63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs20\\heart.10d",
+      "bytes": 174016,
+      "sha256": "11834a5e15da8442f9d666289c4c7bbff6136af2d9cc738665c35c1d34f83cad",
+      "claimed": "11834a5e15da8442f9d666289c4c7bbff6136af2d9cc738665c35c1d34f83cad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs20\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "e0d0ed83221bdd8fe77cce822a942bdc826a573b095f1628d3e39c5231a87b09",
+      "claimed": "e0d0ed83221bdd8fe77cce822a942bdc826a573b095f1628d3e39c5231a87b09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs21\\body.10d",
+      "bytes": 875648,
+      "sha256": "78155e53eada2d03d141e17b5c12063a69b970c546e2800f34071c3589b0337f",
+      "claimed": "78155e53eada2d03d141e17b5c12063a69b970c546e2800f34071c3589b0337f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs21\\heart.10d",
+      "bytes": 174016,
+      "sha256": "b914bf0e69dfd053482afebff39c36e5c0f51a7c5ac85ff990b977d5e05875e1",
+      "claimed": "b914bf0e69dfd053482afebff39c36e5c0f51a7c5ac85ff990b977d5e05875e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs21\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "843f3ddb2451a0c596872661e22ffe5f696588286da71895abc37e871b5379f1",
+      "claimed": "843f3ddb2451a0c596872661e22ffe5f696588286da71895abc37e871b5379f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs22\\body.10d",
+      "bytes": 875648,
+      "sha256": "6636fe76ef0bd7f280f1e6ff551ab0f6166360b1f307cd86974337928fb6cc1b",
+      "claimed": "6636fe76ef0bd7f280f1e6ff551ab0f6166360b1f307cd86974337928fb6cc1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs22\\heart.10d",
+      "bytes": 174016,
+      "sha256": "2c16148cead1017ac89d97365ebda94a79dd5b1e2fc06311da0c76a03071db7e",
+      "claimed": "2c16148cead1017ac89d97365ebda94a79dd5b1e2fc06311da0c76a03071db7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs22\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "254109403115a7d434bad35bbb8a7b8a5b046f64737945bdc734e4f308465a84",
+      "claimed": "254109403115a7d434bad35bbb8a7b8a5b046f64737945bdc734e4f308465a84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\chondrocranial-basal-plate.10d",
+      "bytes": 212032,
+      "sha256": "74efa5a5903630059ff6213356edaf06a9ba02696665628083c220c8fe7e88d4",
+      "claimed": "74efa5a5903630059ff6213356edaf06a9ba02696665628083c220c8fe7e88d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\heart.10d",
+      "bytes": 174016,
+      "sha256": "a5ae3edbe31535b853130ac03671e6a096f1cd37c620194ef431c7477aa8fb22",
+      "claimed": "a5ae3edbe31535b853130ac03671e6a096f1cd37c620194ef431c7477aa8fb22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\left-foot.10d",
+      "bytes": 246656,
+      "sha256": "95225072c794e8ec855117d4909d2684b641cd65d6e0105900069441f7132702",
+      "claimed": "95225072c794e8ec855117d4909d2684b641cd65d6e0105900069441f7132702"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "eb02a090063bcfe6a98e1a523bb41de2c19730d54e641d6bcaeb98c8e6e5435c",
+      "claimed": "eb02a090063bcfe6a98e1a523bb41de2c19730d54e641d6bcaeb98c8e6e5435c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\left-lower-limb.10d",
+      "bytes": 445632,
+      "sha256": "d08266097adf6a26c124a4e03cdfa0a177434345927bcab98a7bcc4479c4c18b",
+      "claimed": "d08266097adf6a26c124a4e03cdfa0a177434345927bcab98a7bcc4479c4c18b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\left-upper-limb.10d",
+      "bytes": 445632,
+      "sha256": "52ac751aaffb56b01a24f5b898b53c94135aed2f4475f472e704cbc21a05988a",
+      "claimed": "52ac751aaffb56b01a24f5b898b53c94135aed2f4475f472e704cbc21a05988a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\neural-vesicle-cast.10d",
+      "bytes": 306752,
+      "sha256": "735646e154d4df9b068bf4e2394e9d1f9fef44e5f286cb8d908ba660cd3c0f7f",
+      "claimed": "735646e154d4df9b068bf4e2394e9d1f9fef44e5f286cb8d908ba660cd3c0f7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\pericardial-recess-cast.10d",
+      "bytes": 372864,
+      "sha256": "a5148fc425f55bb388f7125ee7d51a977e1fd7aae11d5fcf50b4c1ba35c06a11",
+      "claimed": "a5148fc425f55bb388f7125ee7d51a977e1fd7aae11d5fcf50b4c1ba35c06a11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\right-distal-femoral-trochlea-axial.10d",
+      "bytes": 319296,
+      "sha256": "040a9b57c58c5fb00eace7b93c8745328d0dfb26b6d3255d47b7ae2007130f45",
+      "claimed": "040a9b57c58c5fb00eace7b93c8745328d0dfb26b6d3255d47b7ae2007130f45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\right-distal-femoral-trochlea.10d",
+      "bytes": 665216,
+      "sha256": "d3a427aef1c54e2a3e7168ded55b9b775d788ec8645831b2703006e2f80206a1",
+      "claimed": "d3a427aef1c54e2a3e7168ded55b9b775d788ec8645831b2703006e2f80206a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\right-foot.10d",
+      "bytes": 246656,
+      "sha256": "17eb3e12c42e2b6d17f1ab0a73caa7f7d2dcb5f648f782f7efedb797fef9e3fe",
+      "claimed": "17eb3e12c42e2b6d17f1ab0a73caa7f7d2dcb5f648f782f7efedb797fef9e3fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\right-hand.10d",
+      "bytes": 246656,
+      "sha256": "356caf4425ee4db15a66d96e94f434b21bdf01074753c8bb3f5363948b56f016",
+      "claimed": "356caf4425ee4db15a66d96e94f434b21bdf01074753c8bb3f5363948b56f016"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\right-lower-limb.10d",
+      "bytes": 445632,
+      "sha256": "453bc96ace9bc3e6cf125c5c7344009862a1705e76ec49727fb5da03b1b4b232",
+      "claimed": "453bc96ace9bc3e6cf125c5c7344009862a1705e76ec49727fb5da03b1b4b232"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\export\\observed-references\\cs23\\right-upper-limb.10d",
+      "bytes": 445632,
+      "sha256": "09779f9a6972ec60fa588c5bda0dd84cbf572a49d64694440b36e659c84b79eb",
+      "claimed": "09779f9a6972ec60fa588c5bda0dd84cbf572a49d64694440b36e659c84b79eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs01-zygote.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0",
+      "claimed": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs02-compact-morula.10d",
+      "bytes": 82624,
+      "sha256": "098293b4c5b7f2ea8690cbd3b9ea20daac6c2b3d87ca3c1868f5232e32a24b57",
+      "claimed": "098293b4c5b7f2ea8690cbd3b9ea20daac6c2b3d87ca3c1868f5232e32a24b57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs03-free-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1",
+      "claimed": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs04-attaching-blastocyst.10d",
+      "bytes": 95616,
+      "sha256": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709",
+      "claimed": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs05-bilaminar-disc.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532",
+      "claimed": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs06-chorionic-vesicle.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09",
+      "claimed": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs14\\body.10d",
+      "bytes": 875648,
+      "sha256": "68cd478b5991da3df8e5bd157da12e066d6c1c9fa4b34843ebb57c716f7fd07b",
+      "claimed": "68cd478b5991da3df8e5bd157da12e066d6c1c9fa4b34843ebb57c716f7fd07b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs14\\heart.10d",
+      "bytes": 174016,
+      "sha256": "ec301591307e6afa8d75dd9a2ccbaf98cc43c0715e20561ac4c9ec9b0ba5907a",
+      "claimed": "ec301591307e6afa8d75dd9a2ccbaf98cc43c0715e20561ac4c9ec9b0ba5907a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs14\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "19da8d239222e3a7b995c72a8cc4a7dad2f3d733c9f137daa8de3053096e3bcf",
+      "claimed": "19da8d239222e3a7b995c72a8cc4a7dad2f3d733c9f137daa8de3053096e3bcf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs15\\body.10d",
+      "bytes": 875648,
+      "sha256": "bf3194cfe10d22015ce6217d2f7a3ba1a53370d1e79c6dec24834bfaf82bb49a",
+      "claimed": "bf3194cfe10d22015ce6217d2f7a3ba1a53370d1e79c6dec24834bfaf82bb49a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs15\\heart.10d",
+      "bytes": 174016,
+      "sha256": "fe24a17483c2b900f2c8dbb58218f2fcda1c8deddb041d16f3b2d84687c66bcc",
+      "claimed": "fe24a17483c2b900f2c8dbb58218f2fcda1c8deddb041d16f3b2d84687c66bcc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs15\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "156edfa577a6d931a4a43c683ea60388f9f3afa0bad4d44a7b31fd0d7dfe3fb3",
+      "claimed": "156edfa577a6d931a4a43c683ea60388f9f3afa0bad4d44a7b31fd0d7dfe3fb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs16\\body.10d",
+      "bytes": 875648,
+      "sha256": "68568cfbe89abb6e8903cb67fc859d11804240381bd289c7aff5745379ae1aad",
+      "claimed": "68568cfbe89abb6e8903cb67fc859d11804240381bd289c7aff5745379ae1aad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs16\\heart.10d",
+      "bytes": 174016,
+      "sha256": "2d530d7c006abe1643f537f6888a1289d595190e544b3c170e1bbd33b896a6a4",
+      "claimed": "2d530d7c006abe1643f537f6888a1289d595190e544b3c170e1bbd33b896a6a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs16\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "6317ce2b32946f1519c161aa9567de0b1d6dded2f52710c65a6784b34dc60625",
+      "claimed": "6317ce2b32946f1519c161aa9567de0b1d6dded2f52710c65a6784b34dc60625"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs17\\body.10d",
+      "bytes": 875648,
+      "sha256": "0d5136f8237e487f045b06c982df1bb0938a1ceb81bdf171c5415096db991ffb",
+      "claimed": "0d5136f8237e487f045b06c982df1bb0938a1ceb81bdf171c5415096db991ffb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs17\\heart.10d",
+      "bytes": 174016,
+      "sha256": "b54c6accdf8b3a149f0398c1e029772e0ceecaf2b2437deb01876646cd603343",
+      "claimed": "b54c6accdf8b3a149f0398c1e029772e0ceecaf2b2437deb01876646cd603343"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs17\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "5d2c115e108bc1887abe90781e347095f90c2fdec9108545bf3acaeda11f5697",
+      "claimed": "5d2c115e108bc1887abe90781e347095f90c2fdec9108545bf3acaeda11f5697"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs18\\body.10d",
+      "bytes": 875648,
+      "sha256": "b9cc6702d3102f2a898841f9fcd83bc9ca6fcd761fb20e3ac22296122303af39",
+      "claimed": "b9cc6702d3102f2a898841f9fcd83bc9ca6fcd761fb20e3ac22296122303af39"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs18\\heart.10d",
+      "bytes": 174016,
+      "sha256": "9a81ad92c471a751b411a7b80659f6c03c85f15fb2279c87d3b7c6d4dc0961cc",
+      "claimed": "9a81ad92c471a751b411a7b80659f6c03c85f15fb2279c87d3b7c6d4dc0961cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs18\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "49c04f5316481c35467498144d01129a28da53f2f86c862f9f9ae06d1ab5d377",
+      "claimed": "49c04f5316481c35467498144d01129a28da53f2f86c862f9f9ae06d1ab5d377"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs19\\body.10d",
+      "bytes": 875648,
+      "sha256": "233f0c25f99233ece4932fbe0d0127fbcd002ea0b772773c547e9915b77805d4",
+      "claimed": "233f0c25f99233ece4932fbe0d0127fbcd002ea0b772773c547e9915b77805d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs19\\heart.10d",
+      "bytes": 174016,
+      "sha256": "96e89f1efc251e694b5a9ccc7911a0971678fe3b6b586490b065dbd8a4b4e8a1",
+      "claimed": "96e89f1efc251e694b5a9ccc7911a0971678fe3b6b586490b065dbd8a4b4e8a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs19\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "4b83d6fae5c377406709a73db5dce6b43f587ee285826b85615497303cace9a7",
+      "claimed": "4b83d6fae5c377406709a73db5dce6b43f587ee285826b85615497303cace9a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs19\\right-lower-limb.10d",
+      "bytes": 445632,
+      "sha256": "03fb97e8c1d092282079d88d6535524b236da82229d618a96767096c98f5f08f",
+      "claimed": "03fb97e8c1d092282079d88d6535524b236da82229d618a96767096c98f5f08f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs19\\right-upper-limb.10d",
+      "bytes": 445632,
+      "sha256": "824718b7bda7eb58513bc1c9307f015e26daee1d84206c7ed8e09866557ea5dd",
+      "claimed": "824718b7bda7eb58513bc1c9307f015e26daee1d84206c7ed8e09866557ea5dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs20\\body.10d",
+      "bytes": 875648,
+      "sha256": "eb266c29024b2e4c9e66007e667d2890087787ca1fcac2d714fa84342b725b63",
+      "claimed": "eb266c29024b2e4c9e66007e667d2890087787ca1fcac2d714fa84342b725b63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs20\\heart.10d",
+      "bytes": 174016,
+      "sha256": "11834a5e15da8442f9d666289c4c7bbff6136af2d9cc738665c35c1d34f83cad",
+      "claimed": "11834a5e15da8442f9d666289c4c7bbff6136af2d9cc738665c35c1d34f83cad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs20\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "e0d0ed83221bdd8fe77cce822a942bdc826a573b095f1628d3e39c5231a87b09",
+      "claimed": "e0d0ed83221bdd8fe77cce822a942bdc826a573b095f1628d3e39c5231a87b09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs21\\body.10d",
+      "bytes": 875648,
+      "sha256": "78155e53eada2d03d141e17b5c12063a69b970c546e2800f34071c3589b0337f",
+      "claimed": "78155e53eada2d03d141e17b5c12063a69b970c546e2800f34071c3589b0337f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs21\\heart.10d",
+      "bytes": 174016,
+      "sha256": "b914bf0e69dfd053482afebff39c36e5c0f51a7c5ac85ff990b977d5e05875e1",
+      "claimed": "b914bf0e69dfd053482afebff39c36e5c0f51a7c5ac85ff990b977d5e05875e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs21\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "843f3ddb2451a0c596872661e22ffe5f696588286da71895abc37e871b5379f1",
+      "claimed": "843f3ddb2451a0c596872661e22ffe5f696588286da71895abc37e871b5379f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs22\\body.10d",
+      "bytes": 875648,
+      "sha256": "6636fe76ef0bd7f280f1e6ff551ab0f6166360b1f307cd86974337928fb6cc1b",
+      "claimed": "6636fe76ef0bd7f280f1e6ff551ab0f6166360b1f307cd86974337928fb6cc1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs22\\heart.10d",
+      "bytes": 174016,
+      "sha256": "2c16148cead1017ac89d97365ebda94a79dd5b1e2fc06311da0c76a03071db7e",
+      "claimed": "2c16148cead1017ac89d97365ebda94a79dd5b1e2fc06311da0c76a03071db7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs22\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "254109403115a7d434bad35bbb8a7b8a5b046f64737945bdc734e4f308465a84",
+      "claimed": "254109403115a7d434bad35bbb8a7b8a5b046f64737945bdc734e4f308465a84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\probe\\export\\cs23-reference-envelope.10d",
+      "bytes": 103872,
+      "sha256": "9ad0071f1f66fc7dbf12601bfaa268d40bfb33f6c09735176add29ce4bfb9917",
+      "claimed": "9ad0071f1f66fc7dbf12601bfaa268d40bfb33f6c09735176add29ce4bfb9917"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\chondrocranial-basal-plate.10d",
+      "bytes": 212032,
+      "sha256": "74efa5a5903630059ff6213356edaf06a9ba02696665628083c220c8fe7e88d4",
+      "claimed": "74efa5a5903630059ff6213356edaf06a9ba02696665628083c220c8fe7e88d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\heart.10d",
+      "bytes": 174016,
+      "sha256": "a5ae3edbe31535b853130ac03671e6a096f1cd37c620194ef431c7477aa8fb22",
+      "claimed": "a5ae3edbe31535b853130ac03671e6a096f1cd37c620194ef431c7477aa8fb22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\left-foot.10d",
+      "bytes": 246656,
+      "sha256": "95225072c794e8ec855117d4909d2684b641cd65d6e0105900069441f7132702",
+      "claimed": "95225072c794e8ec855117d4909d2684b641cd65d6e0105900069441f7132702"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "eb02a090063bcfe6a98e1a523bb41de2c19730d54e641d6bcaeb98c8e6e5435c",
+      "claimed": "eb02a090063bcfe6a98e1a523bb41de2c19730d54e641d6bcaeb98c8e6e5435c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\left-lower-limb.10d",
+      "bytes": 445632,
+      "sha256": "d08266097adf6a26c124a4e03cdfa0a177434345927bcab98a7bcc4479c4c18b",
+      "claimed": "d08266097adf6a26c124a4e03cdfa0a177434345927bcab98a7bcc4479c4c18b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\left-upper-limb.10d",
+      "bytes": 445632,
+      "sha256": "52ac751aaffb56b01a24f5b898b53c94135aed2f4475f472e704cbc21a05988a",
+      "claimed": "52ac751aaffb56b01a24f5b898b53c94135aed2f4475f472e704cbc21a05988a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\neural-vesicle-cast.10d",
+      "bytes": 306752,
+      "sha256": "735646e154d4df9b068bf4e2394e9d1f9fef44e5f286cb8d908ba660cd3c0f7f",
+      "claimed": "735646e154d4df9b068bf4e2394e9d1f9fef44e5f286cb8d908ba660cd3c0f7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\pericardial-recess-cast.10d",
+      "bytes": 372864,
+      "sha256": "a5148fc425f55bb388f7125ee7d51a977e1fd7aae11d5fcf50b4c1ba35c06a11",
+      "claimed": "a5148fc425f55bb388f7125ee7d51a977e1fd7aae11d5fcf50b4c1ba35c06a11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\right-distal-femoral-trochlea-axial.10d",
+      "bytes": 319296,
+      "sha256": "040a9b57c58c5fb00eace7b93c8745328d0dfb26b6d3255d47b7ae2007130f45",
+      "claimed": "040a9b57c58c5fb00eace7b93c8745328d0dfb26b6d3255d47b7ae2007130f45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\right-distal-femoral-trochlea.10d",
+      "bytes": 665216,
+      "sha256": "d3a427aef1c54e2a3e7168ded55b9b775d788ec8645831b2703006e2f80206a1",
+      "claimed": "d3a427aef1c54e2a3e7168ded55b9b775d788ec8645831b2703006e2f80206a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\right-foot.10d",
+      "bytes": 246656,
+      "sha256": "17eb3e12c42e2b6d17f1ab0a73caa7f7d2dcb5f648f782f7efedb797fef9e3fe",
+      "claimed": "17eb3e12c42e2b6d17f1ab0a73caa7f7d2dcb5f648f782f7efedb797fef9e3fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\right-hand.10d",
+      "bytes": 246656,
+      "sha256": "356caf4425ee4db15a66d96e94f434b21bdf01074753c8bb3f5363948b56f016",
+      "claimed": "356caf4425ee4db15a66d96e94f434b21bdf01074753c8bb3f5363948b56f016"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\right-lower-limb.10d",
+      "bytes": 445632,
+      "sha256": "453bc96ace9bc3e6cf125c5c7344009862a1705e76ec49727fb5da03b1b4b232",
+      "claimed": "453bc96ace9bc3e6cf125c5c7344009862a1705e76ec49727fb5da03b1b4b232"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\export\\stages\\cs23\\right-upper-limb.10d",
+      "bytes": 445632,
+      "sha256": "09779f9a6972ec60fa588c5bda0dd84cbf572a49d64694440b36e659c84b79eb",
+      "claimed": "09779f9a6972ec60fa588c5bda0dd84cbf572a49d64694440b36e659c84b79eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\fetal-early-organs-r2\\canonical\\export\\stages\\ga12\\anatomy.10d",
+      "bytes": 187968,
+      "sha256": "78917ad2b46d298bf95501a08824b59a24f2d2d1a60267b4c50f7a536623b6ba",
+      "claimed": "78917ad2b46d298bf95501a08824b59a24f2d2d1a60267b4c50f7a536623b6ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\fetal-early-organs-r2\\canonical\\export\\stages\\ga12\\ductus-route-cast.10d",
+      "bytes": 28096,
+      "sha256": "7fc6d277358fe6ce6af6897bc36b48277abc1d045a4de3e6e73d70e563305535",
+      "claimed": "7fc6d277358fe6ce6af6897bc36b48277abc1d045a4de3e6e73d70e563305535"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\fetal-early-organs-r2\\canonical\\export\\stages\\ga12\\renal-calyceal-cast.10d",
+      "bytes": 164224,
+      "sha256": "9309b7d1c32153355d59de4a111c428e47dfd6a15347cd81e3e1571e54cd6fbf",
+      "claimed": "9309b7d1c32153355d59de4a111c428e47dfd6a15347cd81e3e1571e54cd6fbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\fetal-early-organs-r2\\canonical\\export\\stages\\ga14\\anatomy.10d",
+      "bytes": 193280,
+      "sha256": "bbde299f4cbdf8c73c2a9aa6d5f6cac2e83756324ee38d75ceb6bb17d4fb5d69",
+      "claimed": "bbde299f4cbdf8c73c2a9aa6d5f6cac2e83756324ee38d75ceb6bb17d4fb5d69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\fetal-early-organs-r2\\canonical\\export\\stages\\ga14\\ductus-route-cast.10d",
+      "bytes": 28096,
+      "sha256": "37cdeb5f1e5cd715812516590ed9babe6ea17192884019359f87a77d00d86f37",
+      "claimed": "37cdeb5f1e5cd715812516590ed9babe6ea17192884019359f87a77d00d86f37"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\fetal-early-organs-r2\\canonical\\export\\stages\\ga14\\renal-calyceal-cast.10d",
+      "bytes": 164224,
+      "sha256": "5a3e9ef5e932d8929840b55b89bea0a559b2f2389b2f3f845bde56b8ee65ae21",
+      "claimed": "5a3e9ef5e932d8929840b55b89bea0a559b2f2389b2f3f845bde56b8ee65ae21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\fetal-early-organs-r2\\canonical\\export\\stages\\ga16\\anatomy.10d",
+      "bytes": 198016,
+      "sha256": "b899557e55b2cb945434f2b067b7256015d2d7996dbbf69bfa1a6c3a8bdd4eca",
+      "claimed": "b899557e55b2cb945434f2b067b7256015d2d7996dbbf69bfa1a6c3a8bdd4eca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\fetal-early-organs-r2\\canonical\\export\\stages\\ga16\\ductus-route-cast.10d",
+      "bytes": 28096,
+      "sha256": "5f809751ef5963b0ea6b3ae4b1c7b89127161eb55bc4bc5147e1a3863d477117",
+      "claimed": "5f809751ef5963b0ea6b3ae4b1c7b89127161eb55bc4bc5147e1a3863d477117"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\fetal-early-organs-r2\\canonical\\export\\stages\\ga16\\renal-calyceal-cast.10d",
+      "bytes": 164224,
+      "sha256": "3deb1e2a2dcf35721db858d424b8d3fe35f0ef15a354fb28a01404fbdc80788d",
+      "claimed": "3deb1e2a2dcf35721db858d424b8d3fe35f0ef15a354fb28a01404fbdc80788d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\dev-growth-allometry-r1\\canonical\\export\\ga14\\human-prenatal-allometric-cranial-thoracic-pelvic-growth-series-ga14-ga24-ga38-ga14.10d",
+      "bytes": 441792,
+      "sha256": "f7d566f66f39d26e1fd62313e8d7de1e3af575684d64b58bb338676f6696913c",
+      "claimed": "f7d566f66f39d26e1fd62313e8d7de1e3af575684d64b58bb338676f6696913c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\dev-growth-allometry-r1\\canonical\\export\\human-prenatal-allometric-cranial-thoracic-pelvic-growth-series-ga14-ga24-ga38.10d",
+      "bytes": 470016,
+      "sha256": "8117b4df35b1cb0c56412803571a72d3a5a82c1563e962f1f6c052e2950d4c64",
+      "claimed": "8117b4df35b1cb0c56412803571a72d3a5a82c1563e962f1f6c052e2950d4c64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\dev-growth-allometry-r1\\canonical\\export\\ga38\\human-prenatal-allometric-cranial-thoracic-pelvic-growth-series-ga14-ga24-ga38-ga38.10d",
+      "bytes": 478784,
+      "sha256": "64eb374595c8841353cb5ed0dffd9fb0cca73175af199659bcdeb6c2fb873499",
+      "claimed": "64eb374595c8841353cb5ed0dffd9fb0cca73175af199659bcdeb6c2fb873499"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.hmc",
+      "bytes": 17712691,
+      "sha256": "32454a23688f098e90ee8e8d19a77c23f885d887807c717bc36de3df9a258a65",
+      "claimed": "32454a23688f098e90ee8e8d19a77c23f885d887807c717bc36de3df9a258a65"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\embryo-cs14-cs23-r2\\canonical\\human-embryo-cs14-to-cs23-neural-tube-pharyngeal-arches-and-chondrocranium-limbs.hmc",
+      "bytes": 66587709,
+      "sha256": "bf8c81f09cdd0006d082579517c1ef607874818c74dbb3a180ab27471c04cf19",
+      "claimed": "bf8c81f09cdd0006d082579517c1ef607874818c74dbb3a180ab27471c04cf19"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\fetal-early-organs-r2\\canonical\\human-fetal-ga12-to-ga16-thoracoabdominal-viscera-and-metanephric-kidneys.hmc",
+      "bytes": 10059152,
+      "sha256": "a2bff22200c23d8a1837d48e74da3ab6f5a1c3bb8c2b7395d081f125ac28643d",
+      "claimed": "a2bff22200c23d8a1837d48e74da3ab6f5a1c3bb8c2b7395d081f125ac28643d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\dev-growth-allometry-r1\\canonical\\human-prenatal-allometric-cranial-thoracic-pelvic-growth-series-ga14-ga24-ga38.hmc",
+      "bytes": 19107985,
+      "sha256": "03f8731462baff4f042cfa3865a320b33538aaca0ef145a30453b804b4e46416",
+      "claimed": "03f8731462baff4f042cfa3865a320b33538aaca0ef145a30453b804b4e46416"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\probe\\source.vibe",
+      "bytes": 59909,
+      "sha256": "b178c8d24c4da9997a3809290ce58078115f7cf12d6fdee905db1d9a6a69ea15",
+      "claimed": "b178c8d24c4da9997a3809290ce58078115f7cf12d6fdee905db1d9a6a69ea15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\neural\\source.vibe",
+      "bytes": 63628,
+      "sha256": "f7f1ce51430d5e8294ece6f5ed8314237624a9d3e795bb67c3fcc3afde73aa5b",
+      "claimed": "f7f1ce51430d5e8294ece6f5ed8314237624a9d3e795bb67c3fcc3afde73aa5b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\coelom\\source.vibe",
+      "bytes": 60103,
+      "sha256": "734ce046480d4e2ea52b35a89869c8ff9d2907e57c746d7fd21bc5e3710d792f",
+      "claimed": "734ce046480d4e2ea52b35a89869c8ff9d2907e57c746d7fd21bc5e3710d792f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\middle\\source.vibe",
+      "bytes": 1046560,
+      "sha256": "06f34171b4cfdd46f0c9af74a2a14775fb87f890127dd5d817396c0e5a02fef3",
+      "claimed": "06f34171b4cfdd46f0c9af74a2a14775fb87f890127dd5d817396c0e5a02fef3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial\\source.vibe",
+      "bytes": 279280,
+      "sha256": "fc29666e1755ff6e59b100f2a7d554468effd3d73aab08d1e806bed6d119e51a",
+      "claimed": "fc29666e1755ff6e59b100f2a7d554468effd3d73aab08d1e806bed6d119e51a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\9-13\\source.vibe",
+      "bytes": 163242,
+      "sha256": "37d5b18406929f8c88f521a8d1b74d75972b3a98db5ed61388c1881150f189f4",
+      "claimed": "37d5b18406929f8c88f521a8d1b74d75972b3a98db5ed61388c1881150f189f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\source.vibe",
+      "bytes": 416931,
+      "sha256": "2a1ffed0ed7d022ecadb7942b2e14219e4e739a72e35840d3251f69303585007",
+      "claimed": "2a1ffed0ed7d022ecadb7942b2e14219e4e739a72e35840d3251f69303585007"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\source.vibe",
+      "bytes": 434508,
+      "sha256": "e19ed14b357bde89fb2e2dbcd95a84a0e022577e8a685b953565ea8246d1df5c",
+      "claimed": "e19ed14b357bde89fb2e2dbcd95a84a0e022577e8a685b953565ea8246d1df5c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\source.vibe",
+      "bytes": 432407,
+      "sha256": "d923ab8c7623c23521d23a300de416e18f1ca19d4388c0d755ba8ef52d956adc",
+      "claimed": "d923ab8c7623c23521d23a300de416e18f1ca19d4388c0d755ba8ef52d956adc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\interpolation\\source.vibe",
+      "bytes": 109066,
+      "sha256": "6a2b7f50b5bce13cb08fbade80115eef4b492a938687d0f1638b8d9cd0022a43",
+      "claimed": "6a2b7f50b5bce13cb08fbade80115eef4b492a938687d0f1638b8d9cd0022a43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 351161,
+      "sha256": "722b8ceb72c3060a4c2d65fdb2a2e5a82884b541b76bb1d83acb15189bd9ad8d",
+      "claimed": "722b8ceb72c3060a4c2d65fdb2a2e5a82884b541b76bb1d83acb15189bd9ad8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 287931,
+      "sha256": "5d77c1c257674012b5dfd0df87b3f92cbd4c2ae99c0b0047ec80477d5fc3df80",
+      "claimed": "5d77c1c257674012b5dfd0df87b3f92cbd4c2ae99c0b0047ec80477d5fc3df80"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 352121,
+      "sha256": "adf66a5bcfe101f3f27ac75336885d64bb5b8dd687ad23e9e2c48ac941a37c47",
+      "claimed": "adf66a5bcfe101f3f27ac75336885d64bb5b8dd687ad23e9e2c48ac941a37c47"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\cs01\\front-view-assumed.png",
+      "bytes": 210400,
+      "sha256": "0001bc50d47a7fa48127db06d45253b31650e5560732cc07b97c89017dff7dd3",
+      "claimed": "0001bc50d47a7fa48127db06d45253b31650e5560732cc07b97c89017dff7dd3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\cs01\\side-view-assumed.png",
+      "bytes": 187141,
+      "sha256": "ed3f3b044f14f9b0663ef8ef6e95d144ea05fb5aba2616be0aa8c5564c4daaa7",
+      "claimed": "ed3f3b044f14f9b0663ef8ef6e95d144ea05fb5aba2616be0aa8c5564c4daaa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\cs01\\three-quarter-view-assumed.png",
+      "bytes": 159262,
+      "sha256": "365fd59b9cd81439860d49268c50c63590bc0c316242e9f3cc38041fe5e5f751",
+      "claimed": "365fd59b9cd81439860d49268c50c63590bc0c316242e9f3cc38041fe5e5f751"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\cs12\\front-view-assumed.png",
+      "bytes": 154357,
+      "sha256": "be9593323986b241127f4cb79eddaed341a792d3edba62d1d0e8c266b156f1c4",
+      "claimed": "be9593323986b241127f4cb79eddaed341a792d3edba62d1d0e8c266b156f1c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\cs12\\side-view-assumed.png",
+      "bytes": 155872,
+      "sha256": "35aaa50d1e2b6f3db0e0cb2aeb6e9e9061e53385e48fef6c9313bdbf4a6d36f5",
+      "claimed": "35aaa50d1e2b6f3db0e0cb2aeb6e9e9061e53385e48fef6c9313bdbf4a6d36f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\cs12\\three-quarter-view-assumed.png",
+      "bytes": 140943,
+      "sha256": "ebf65a3b8ad77902ddd8db4d525351d7fe24f31a9a361734809a57b5c4ca0cd6",
+      "claimed": "ebf65a3b8ad77902ddd8db4d525351d7fe24f31a9a361734809a57b5c4ca0cd6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\ga09\\front-view-assumed.png",
+      "bytes": 208485,
+      "sha256": "8421f36fa83628fdc616732c1b07a37d6dffe5e9d6db8db36f1ef98d159b12ed",
+      "claimed": "8421f36fa83628fdc616732c1b07a37d6dffe5e9d6db8db36f1ef98d159b12ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\ga09\\side-view-assumed.png",
+      "bytes": 142486,
+      "sha256": "56217641c9e2b963027931bbea747fc1360c3019e92d8f6000ceaacfdd5b46e0",
+      "claimed": "56217641c9e2b963027931bbea747fc1360c3019e92d8f6000ceaacfdd5b46e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\ga09\\three-quarter-view-assumed.png",
+      "bytes": 172516,
+      "sha256": "a4b339faed2a975cbf328dfe1a5f4a2c4a57d104f0b34a429207d4461c1e626b",
+      "claimed": "a4b339faed2a975cbf328dfe1a5f4a2c4a57d104f0b34a429207d4461c1e626b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\ga24\\front-view-assumed.png",
+      "bytes": 338144,
+      "sha256": "6d5decfb577c2f05e510b67621ce290571b13863818d12b05552631a5000edb2",
+      "claimed": "6d5decfb577c2f05e510b67621ce290571b13863818d12b05552631a5000edb2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\ga24\\side-view-assumed.png",
+      "bytes": 353256,
+      "sha256": "db801cd04a123bd2f0b7fbcfc207188b08c5efcea73aca3a4b3f717445eda4b0",
+      "claimed": "db801cd04a123bd2f0b7fbcfc207188b08c5efcea73aca3a4b3f717445eda4b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\ga24\\three-quarter-view-assumed.png",
+      "bytes": 360391,
+      "sha256": "80e9f5830f61e09e14abad1bef6b656a18432aae544a7dbb6d80fd732f667aed",
+      "claimed": "80e9f5830f61e09e14abad1bef6b656a18432aae544a7dbb6d80fd732f667aed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\ga40\\front-view-assumed.png",
+      "bytes": 344970,
+      "sha256": "0230cc60f77feeb364e07f4a03ee9df92d6b1ca89b19dfd8bcac1a6090a3693a",
+      "claimed": "0230cc60f77feeb364e07f4a03ee9df92d6b1ca89b19dfd8bcac1a6090a3693a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\ga40\\side-view-assumed.png",
+      "bytes": 365714,
+      "sha256": "2b46c63c35f847066ec84c95f8a369f3a17dbcba5ffa6d2e6b14d3a57da5acdb",
+      "claimed": "2b46c63c35f847066ec84c95f8a369f3a17dbcba5ffa6d2e6b14d3a57da5acdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\ga40\\three-quarter-view-assumed.png",
+      "bytes": 372841,
+      "sha256": "67ae1db74c168aa8c018766755ebcad5fe1c9529c4967a9a71fe214bbcb6cd0e",
+      "claimed": "67ae1db74c168aa8c018766755ebcad5fe1c9529c4967a9a71fe214bbcb6cd0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\cs12-paraxial-structure\\front-view-assumed.png",
+      "bytes": 157635,
+      "sha256": "b10a2aaf192037bb72494a8556f8678c162d0d9e5aca60dc1c62d9c8ebcfd74e",
+      "claimed": "b10a2aaf192037bb72494a8556f8678c162d0d9e5aca60dc1c62d9c8ebcfd74e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\cs12-paraxial-structure\\side-view-assumed.png",
+      "bytes": 170961,
+      "sha256": "9b89aea5e748214ea97a37ab47a3432f9b1c6b7e38c90b0d37a7826bf2b2aa3e",
+      "claimed": "9b89aea5e748214ea97a37ab47a3432f9b1c6b7e38c90b0d37a7826bf2b2aa3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\cs12-paraxial-structure\\three-quarter-view-assumed.png",
+      "bytes": 141251,
+      "sha256": "b101afc33016bd1a3b92197b0d303ac96790978b8386e127be3623ac73325d30",
+      "claimed": "b101afc33016bd1a3b92197b0d303ac96790978b8386e127be3623ac73325d30"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\fetal-vertebral-cartilage-comparison\\front-view-assumed.png",
+      "bytes": 117360,
+      "sha256": "c0c005e0646d2bd2a6cffc5cf3db44ba835bb8cc7de53f7b71e3cf9a70713f8b",
+      "claimed": "c0c005e0646d2bd2a6cffc5cf3db44ba835bb8cc7de53f7b71e3cf9a70713f8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\fetal-vertebral-cartilage-comparison\\side-view-assumed.png",
+      "bytes": 109991,
+      "sha256": "5a4af92c087384a500b6a29bc736ae0ad4fb9b7c7268a9e15b911987495f841e",
+      "claimed": "5a4af92c087384a500b6a29bc736ae0ad4fb9b7c7268a9e15b911987495f841e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\supplementary-preview\\fetal-vertebral-cartilage-comparison\\three-quarter-view-assumed.png",
+      "bytes": 116178,
+      "sha256": "592e3214a9f26393df989c18d458e08a73bdee2ef4df687070f37f4085746e5d",
+      "claimed": "592e3214a9f26393df989c18d458e08a73bdee2ef4df687070f37f4085746e5d"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\source-leaf.hmc",
+      "bytes": 1009870,
+      "sha256": "cee71e8c599d48ae42cbaf21fc06dabad196dd7d910da6b971d9313f579c0c04"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\source-leaf.hmc",
+      "bytes": 1054958,
+      "sha256": "789b95f94281de5dcf3ef5642b6ad786698ce0f73081466e1d04d03752249ef5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\source-leaf.hmc",
+      "bytes": 1034486,
+      "sha256": "864a700a3e00a2a681799f320ef2d402044e96a49a5db91a771cb06fbe886033"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\9-13\\source-leaf.hmc",
+      "bytes": 344331,
+      "sha256": "05f54fac222635e6db2d2e704df36559ec86e3cc7e3a0d17d3bc67142bff7dfc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial\\source-leaf.hmc",
+      "bytes": 1968837,
+      "sha256": "ae05a2c94fc8a9d8992f293a65678900edd7ebc9c5b438e60df6645e6f8f2285"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-geometry\\source-leaf.hmc",
+      "bytes": 160994,
+      "sha256": "6b6006c25d5ebe03fe4a46c277d8c32249b04427c6d40e5872988b28b6ad3084"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-local\\source-leaf.hmc",
+      "bytes": 1571527,
+      "sha256": "485c20d00daf98a4496da237535a12cd32fbb8c6712024b2581fa006da76ceeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-reduced\\source-leaf.hmc",
+      "bytes": 1039049,
+      "sha256": "21a21bdbbf7ca27a659c76a238492e032d0621cd8ecd99ce8710f023a20cbf68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\coelom\\source-leaf.hmc",
+      "bytes": 1447982,
+      "sha256": "4e3e253e0b65d6edacad53fe01cdcbe893c5ba18831da01d9b9debdf45479f3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\interpolation\\source-leaf.hmc",
+      "bytes": 260854,
+      "sha256": "274b1acdeb0b1439f0f4e6d9772b29cd10c49200d2bdaa5b2d174e3f7273f92d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\middle\\source-leaf.hmc",
+      "bytes": 2070208,
+      "sha256": "8b1aabf02d05abd65cf49c8939613160c9bd410727049499c2ca846d7df1d9f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\neural\\source-leaf.hmc",
+      "bytes": 2404323,
+      "sha256": "b28fc7c9294e56a82bef284f9c7898de3a03c416d6cbdbc04816dbfcc3de1ec4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\probe\\source-leaf.hmc",
+      "bytes": 232250,
+      "sha256": "86d1402f9579facb5dab334ccc6e44e2a5e4b4669d4d403846790bdf1777c35d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\human-carnegie-cs01-cs23-and-fetal-ga09-ga40-chronological-morphometric-reference-series-skl2.10d",
+      "bytes": 506048,
+      "sha256": "2c47c1076badb470cae14591c71848568cf67c8f8427226cc5214a67e518dfc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\pre-rig-primary.10d",
+      "bytes": 502400,
+      "sha256": "e7d5086aaaff40bb74ad39466a301f652ebbac38e1ac25bf21e76a92011597d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga14-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "38a94cf960af2ad2af7d9ffbfdbfc8ab3e5f2accb7af13626f0185145db1223c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga15-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "87fe39467567accbc902581895e806a3869a76f08cd3ed88152625ad1e4d1933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga16-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "45044d4d2192b47a0051a13bb27c21fc33e74d9e1be476d1cb084e73b24cb869"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga17-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "90cd550451f109016d3bf5941707c10c0ba775be90e34f68edb6b806a75ce970"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga18-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "a930e7dd91bab6290de727307dee12daf936f8afb686d8eb3df11f721710cd86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga19-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "7fc76b74b7cd632f2be8bb196e47bf2ca9743c6fb1e22cb911e78ae979b58e3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga20-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "17f277f01be67f65008a4d70c6193517b1b1c7f36a740cc87691ad01a396950e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga21-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "775ddd0dec5a7cb9b20e233e5c8bee9e29c8971091a63bb86d8ad1789fb02b51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga22-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "1145936f8ca91432f64ec270801cd53686fa02e764116a1cf8d6515b9b445f18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga23-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "ffd344f8d6c2864b346de8b16e012b0ce0abd6511f5365276799dcf83c3fcd9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga24-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "4f0fadb225afcb97723cc49ba3490256584892e5b820ff10272d166b9b8b3a38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga25-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "d3915b05703c978f5884e831e2273786f7b7734c6c67b24a7cc6fdc700b20d0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga26-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "3d2fc41b4ca91a7444b2a069de392b3611a033505f475828937cd821e4fdf9a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga27-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "d70c314fb0efbd20c890433ea3c7685ed748bb1632a176a2114f7c3a324f5860"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga28-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "530987d457b1831645745c3b024328b86836f12c31b1d7efb1b27cdbf0dd3ad6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga29-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "947bc907f1987dbab898a62141eb21371b5c7e230f3590c1059de54686b87432"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga30-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "29eecc4d22b136da842fed53a5ff3d869582d12209a434541128d1a6ae4d9088"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga31-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "977f7c5ad8cd0b511bba5a1be334161eebbab555f447bd8ba322e46afcf94ac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga32-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "fc4df624a71ec51336900b598ffcc84f6d531e94752a16d12efb4eff86526840"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga33-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "d70c84badc54fa8891d146c0d476db85054f698a140f35cffb0aa61ce67aa6fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga34-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "5a14d1d7b9a418bae62a48acc3cd3bb9b1bd3a5c0aa2a05947a1ce3c38d5ed77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga35-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "fbeb5a45523c40edebef38cd9e43e26870e30ecb86156bb27ec4ff9d090ba4ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga36-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "5505be31782dee97f08efa80aa9b09023bfa2a4cf9b34e5b5d404185108d0334"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga37-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "4cd0d80485b52a6f299727728053d3c9036edd8e1c0f9572f87675bef0eed22d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga38-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "a623305ea4d266822fb178db437d28de2a476d8733718dde189a0d780f72527f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga39-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "c7df219c7b232c523bca942f58b88c526710993765eda1008aecd5c595ea4438"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\biometry\\ga40-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "70b591430f73e90efe71363d8dfed52391dffad49d317262ad1953f9d86cd56f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\cut-sources\\cs12-axial-segmentation.10d",
+      "bytes": 656768,
+      "sha256": "10213f8a127d650091e71835b8baf021c6f014664095c132d03273a72d84e31c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\cut-sources\\developmental-neural-axis-reference-lumen.10d",
+      "bytes": 502400,
+      "sha256": "e7d5086aaaff40bb74ad39466a301f652ebbac38e1ac25bf21e76a92011597d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\cut-sources\\developmental-visceral-coelomic-reference-lumen.10d",
+      "bytes": 736256,
+      "sha256": "eca12fe99f4bfccda5b4ef9873ae971d84466c92478549867f408fe441cb577e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\dissection\\centrum-2.10d",
+      "bytes": 10112,
+      "sha256": "fcb939196b858b8a23c5a130b340948e792722b46e0f4f5d7744aa52f1edb35b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\dissection\\cs12-neural-channel-cast.10d",
+      "bytes": 15296,
+      "sha256": "6e51498fb7b9c18f9556505cd844c5b4f5d064ed8bc67c4bf89698a219b55db6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\dissection\\cs12-paraxial-structure.10d",
+      "bytes": 153408,
+      "sha256": "186663d32ddfa74359499e9a6af5906e254b5758bd0ddc9cf33f56e1d96ab256"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\dissection\\cs23-neural-axis-cast.10d",
+      "bytes": 23104,
+      "sha256": "ea21d2e87aa0b363e7122e1c6a0f2ba5451abb290269c4566b36badb7317be3f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\dissection\\cs23-pericardial-coelomic-cast.10d",
+      "bytes": 26368,
+      "sha256": "dcee844e8b543b344a45031c8daa75fb236daed2d31a3f1549b22f838f8fd3f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\dissection\\cs23-reference-envelope.10d",
+      "bytes": 103872,
+      "sha256": "9ad0071f1f66fc7dbf12601bfaa268d40bfb33f6c09735176add29ce4bfb9917"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\dissection\\fetal-vertebral-cartilage-comparison.10d",
+      "bytes": 288192,
+      "sha256": "c335cd82b271bb4a9ed733dc58b9fcd49e122bff66673a0d06e7789ccbd5e620"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\dissection\\left-neural-arch-2.10d",
+      "bytes": 10176,
+      "sha256": "af19b4527f7816d0366c4b1b8cc919ad5970a2c4bbe452b5bcc3146a6423e95d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\dissection\\right-neural-arch-2.10d",
+      "bytes": 10176,
+      "sha256": "ccf773a46918dfb71a16b0e1c6ce59a0a5e048e0a242681afd0b9c812388f45e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\interpolation\\ga14p5.10d",
+      "bytes": 38272,
+      "sha256": "6e7d3becbee67cc05a0396c57f8ac665deb268e60801b22342217558a45658a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\interpolation\\ga24p5.10d",
+      "bytes": 45824,
+      "sha256": "06e6ebe4576e5ae80db167c4ef70133f90597a4297642805c9f6470f26a52491"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\interpolation\\ga38p5.10d",
+      "bytes": 44736,
+      "sha256": "4486d9b98d64d22957d5a8629490a7939c4a2a1ac8efa9194f195fbe872e65c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga12-ductus-route-cast.10d",
+      "bytes": 28096,
+      "sha256": "7fc6d277358fe6ce6af6897bc36b48277abc1d045a4de3e6e73d70e563305535"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga12-renal-calyceal-cast.10d",
+      "bytes": 164224,
+      "sha256": "9309b7d1c32153355d59de4a111c428e47dfd6a15347cd81e3e1571e54cd6fbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga12-viscera.10d",
+      "bytes": 187968,
+      "sha256": "78917ad2b46d298bf95501a08824b59a24f2d2d1a60267b4c50f7a536623b6ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga14-allometry.10d",
+      "bytes": 441792,
+      "sha256": "f7d566f66f39d26e1fd62313e8d7de1e3af575684d64b58bb338676f6696913c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga14-ductus-route-cast.10d",
+      "bytes": 28096,
+      "sha256": "37cdeb5f1e5cd715812516590ed9babe6ea17192884019359f87a77d00d86f37"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga14-renal-calyceal-cast.10d",
+      "bytes": 164224,
+      "sha256": "5a3e9ef5e932d8929840b55b89bea0a559b2f2389b2f3f845bde56b8ee65ae21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga14-viscera.10d",
+      "bytes": 193280,
+      "sha256": "bbde299f4cbdf8c73c2a9aa6d5f6cac2e83756324ee38d75ceb6bb17d4fb5d69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga16-ductus-route-cast.10d",
+      "bytes": 28096,
+      "sha256": "5f809751ef5963b0ea6b3ae4b1c7b89127161eb55bc4bc5147e1a3863d477117"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga16-renal-calyceal-cast.10d",
+      "bytes": 164224,
+      "sha256": "3deb1e2a2dcf35721db858d424b8d3fe35f0ef15a354fb28a01404fbdc80788d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga16-viscera.10d",
+      "bytes": 198016,
+      "sha256": "b899557e55b2cb945434f2b067b7256015d2d7996dbbf69bfa1a6c3a8bdd4eca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga24-allometry.10d",
+      "bytes": 470016,
+      "sha256": "8117b4df35b1cb0c56412803571a72d3a5a82c1563e962f1f6c052e2950d4c64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\ga38-allometry.10d",
+      "bytes": 478784,
+      "sha256": "64eb374595c8841353cb5ed0dffd9fb0cca73175af199659bcdeb6c2fb873499"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs01.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs02.10d",
+      "bytes": 82624,
+      "sha256": "098293b4c5b7f2ea8690cbd3b9ea20daac6c2b3d87ca3c1868f5232e32a24b57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs03.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs04.10d",
+      "bytes": 95616,
+      "sha256": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs05.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs06.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs07.10d",
+      "bytes": 141056,
+      "sha256": "36a5a7d27a281d0e075900eed490174476dbbdc963ecb76cc09cafaae783de8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs08.10d",
+      "bytes": 141056,
+      "sha256": "c9a7d49ce7332420b3c18ecc2f193f09d3621855a51646ac0f0cafe07941012c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs09.10d",
+      "bytes": 141056,
+      "sha256": "3d3a7ac5381647771cc9f1c3fdccff3d22120b8bbfdb44f74ebcc703b1f840e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs10.10d",
+      "bytes": 141056,
+      "sha256": "f597beb642aca64cdc545cfdd073b494efe8fbe1d6dad34d81eefbf4c891f638"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs11.10d",
+      "bytes": 141056,
+      "sha256": "6ab4ea07682075780fc69b74f01846929e01a09bc64df6d39f92d66fc777031e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs12.10d",
+      "bytes": 141056,
+      "sha256": "65f3c440ee83ae2b24fcfb00e9482bce4a581578a70465a6f073f1a63fb8e940"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs13.10d",
+      "bytes": 141056,
+      "sha256": "77a1d240d84f72b9f80981dac15969c67d737cb3d318cc91c8f22e14c10d3104"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs14.10d",
+      "bytes": 875648,
+      "sha256": "68cd478b5991da3df8e5bd157da12e066d6c1c9fa4b34843ebb57c716f7fd07b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs15.10d",
+      "bytes": 875648,
+      "sha256": "bf3194cfe10d22015ce6217d2f7a3ba1a53370d1e79c6dec24834bfaf82bb49a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs16.10d",
+      "bytes": 875648,
+      "sha256": "68568cfbe89abb6e8903cb67fc859d11804240381bd289c7aff5745379ae1aad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs17.10d",
+      "bytes": 875648,
+      "sha256": "0d5136f8237e487f045b06c982df1bb0938a1ceb81bdf171c5415096db991ffb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs18.10d",
+      "bytes": 875648,
+      "sha256": "b9cc6702d3102f2a898841f9fcd83bc9ca6fcd761fb20e3ac22296122303af39"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs19.10d",
+      "bytes": 875648,
+      "sha256": "233f0c25f99233ece4932fbe0d0127fbcd002ea0b772773c547e9915b77805d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs20.10d",
+      "bytes": 875648,
+      "sha256": "eb266c29024b2e4c9e66007e667d2890087787ca1fcac2d714fa84342b725b63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs21.10d",
+      "bytes": 875648,
+      "sha256": "78155e53eada2d03d141e17b5c12063a69b970c546e2800f34071c3589b0337f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs22.10d",
+      "bytes": 875648,
+      "sha256": "6636fe76ef0bd7f280f1e6ff551ab0f6166360b1f307cd86974337928fb6cc1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\cs23.10d",
+      "bytes": 103872,
+      "sha256": "9ad0071f1f66fc7dbf12601bfaa268d40bfb33f6c09735176add29ce4bfb9917"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga09.10d",
+      "bytes": 32192,
+      "sha256": "0677272dab7ac7c132709704784730aa9297c7b568754bcc464ca6a171de3c8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga10.10d",
+      "bytes": 32192,
+      "sha256": "8f44c2dddf279a9486e6c7b733ef12b938d66e260f219c35269c1c0259ff44a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga11.10d",
+      "bytes": 32192,
+      "sha256": "5a2def67cc55c261cf0d5d3a5a16b86ae73b5700b4756078bd8590c5e71fe28a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga12.10d",
+      "bytes": 32192,
+      "sha256": "bd6e466362802e6e8ac74019c79068eb0866c748604dc31b360cfe53055d4e3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga13.10d",
+      "bytes": 32192,
+      "sha256": "28fa7a24687fd3823f625f5571fa61a8a9ba210aa5d4a57decec5d40117a20f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga14.10d",
+      "bytes": 38272,
+      "sha256": "3e11430fccf6d59bff61e4dcb67fca432cab060f9f755b86147f67866c35df10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga15.10d",
+      "bytes": 38272,
+      "sha256": "f433443ea779d61ffd4e554dfba82a5592a667f2090f0e23e1b3f2e2e99c6fc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga16.10d",
+      "bytes": 38272,
+      "sha256": "6993b7aff32e6113ad3b94a07c8ebd9d7e0e4c231536cd1071622120d67dd6bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga17.10d",
+      "bytes": 38272,
+      "sha256": "70dfec1b0e192264a64b6f872ff690ad5df95f25db691c78e60baf68e6c00958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga18.10d",
+      "bytes": 40704,
+      "sha256": "90124760a4173391f350dd44f025795ca0946b8e63bb44e9dce68362d0388453"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga19.10d",
+      "bytes": 43968,
+      "sha256": "74c83721f349d41f6a33f307a717ee05878afdcdc0268e53b4be3d11a6c6f13f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga20.10d",
+      "bytes": 47424,
+      "sha256": "491cb28bc48d5fede3909ae019f352492d4286a8eda1897be2dcac09efb0e95f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga21.10d",
+      "bytes": 50432,
+      "sha256": "733630937161dbe8b462353dc230ecb78cb94da27d12b41bec5099d9d860abf1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga22.10d",
+      "bytes": 48768,
+      "sha256": "c09f411c1a711ec69aa311d65fa4e2d69b5b8a209b932c923b30fa6ff2f339b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga23.10d",
+      "bytes": 47168,
+      "sha256": "3253a5295635baa654c1c99dd550aefec1fe0de3ac492c1928610e6f8590563e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga24.10d",
+      "bytes": 45824,
+      "sha256": "77171c740f0601206345bc7319ad1558f5597512676f50165fa6e9dee31f1440"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga25.10d",
+      "bytes": 45568,
+      "sha256": "4c1c2b4c82c9eed705661c54666dd225c198e5fba362ec42579abcaf35ce4376"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga26.10d",
+      "bytes": 44992,
+      "sha256": "5e1baabd65e987ca5ff973b1ffc7af7c03a90bb1bbc381739ed2a8d0cabb283c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga27.10d",
+      "bytes": 45312,
+      "sha256": "2ac1412945c2e12b2cdb6535ea59a1f9bf700c86bc7db65e1019bc152d9972ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga28.10d",
+      "bytes": 44992,
+      "sha256": "e0e8fcd1ce1fd5fa918e524738dbef26d807ed3cdd3107badd02f3f25bd1baed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga29.10d",
+      "bytes": 44992,
+      "sha256": "87d18b1be83a2f6a3150c04949a15da65b3637215c8465ee8c7eaae5c384d98e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga30.10d",
+      "bytes": 44736,
+      "sha256": "2d4caa03015744445dc9c2d33f17212093d1e5113645375177e2fedfb9edd72a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga31.10d",
+      "bytes": 44736,
+      "sha256": "8e8250f4ddb3c8a3887bdc586e050776d9d155f7083e4ebab35751bce0d7b09f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga32.10d",
+      "bytes": 44736,
+      "sha256": "d7ec925f6752269844f69191ec1e4413d1c8b35990ddb6def331abb41eccfb72"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga33.10d",
+      "bytes": 44480,
+      "sha256": "3572985b9cdd3bcfc03ac0eb5b2425c5c1b7958b4ba1a9cdf4eb9796edb9f92e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga34.10d",
+      "bytes": 44480,
+      "sha256": "9bf70d8edab5fe3faad6964c8b9717d88a32c2f78e46d17e1541968f2784ef60"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga35.10d",
+      "bytes": 44736,
+      "sha256": "025507c9caf77cbffae3c64cb8081d62dee9f572f4ce96bca87a156c253c101f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga36.10d",
+      "bytes": 44736,
+      "sha256": "457123f7e540854be2bc3538cddb5eb8d7e0e3454d3fa996f4367cd091cfb400"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga37.10d",
+      "bytes": 44736,
+      "sha256": "e93b04f4ad835c5accdc02f0683699685cb45bed6061ccb6b06f2c40eeb01fa3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga38.10d",
+      "bytes": 44736,
+      "sha256": "2d32d18d0df40644f1a14ef79a532af7b29eb1d02e938e805e51e0301cfccfae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga39.10d",
+      "bytes": 44736,
+      "sha256": "7f01cab11a6e77c65e65726b1ab7687f2405bb7853ea0c56ca55c50e8997861c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\stages\\ga40.10d",
+      "bytes": 44736,
+      "sha256": "b4b1cd7aa5ad03817c377d703a970ffcf883d965497fc5fa4d21008b9a401676"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs14\\body.10d",
+      "bytes": 875648,
+      "sha256": "68cd478b5991da3df8e5bd157da12e066d6c1c9fa4b34843ebb57c716f7fd07b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs14\\heart.10d",
+      "bytes": 174016,
+      "sha256": "ec301591307e6afa8d75dd9a2ccbaf98cc43c0715e20561ac4c9ec9b0ba5907a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs14\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "19da8d239222e3a7b995c72a8cc4a7dad2f3d733c9f137daa8de3053096e3bcf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs15\\body.10d",
+      "bytes": 875648,
+      "sha256": "bf3194cfe10d22015ce6217d2f7a3ba1a53370d1e79c6dec24834bfaf82bb49a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs15\\heart.10d",
+      "bytes": 174016,
+      "sha256": "fe24a17483c2b900f2c8dbb58218f2fcda1c8deddb041d16f3b2d84687c66bcc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs15\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "156edfa577a6d931a4a43c683ea60388f9f3afa0bad4d44a7b31fd0d7dfe3fb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs16\\body.10d",
+      "bytes": 875648,
+      "sha256": "68568cfbe89abb6e8903cb67fc859d11804240381bd289c7aff5745379ae1aad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs16\\heart.10d",
+      "bytes": 174016,
+      "sha256": "2d530d7c006abe1643f537f6888a1289d595190e544b3c170e1bbd33b896a6a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs16\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "6317ce2b32946f1519c161aa9567de0b1d6dded2f52710c65a6784b34dc60625"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs17\\body.10d",
+      "bytes": 875648,
+      "sha256": "0d5136f8237e487f045b06c982df1bb0938a1ceb81bdf171c5415096db991ffb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs17\\heart.10d",
+      "bytes": 174016,
+      "sha256": "b54c6accdf8b3a149f0398c1e029772e0ceecaf2b2437deb01876646cd603343"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs17\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "5d2c115e108bc1887abe90781e347095f90c2fdec9108545bf3acaeda11f5697"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs18\\body.10d",
+      "bytes": 875648,
+      "sha256": "b9cc6702d3102f2a898841f9fcd83bc9ca6fcd761fb20e3ac22296122303af39"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs18\\heart.10d",
+      "bytes": 174016,
+      "sha256": "9a81ad92c471a751b411a7b80659f6c03c85f15fb2279c87d3b7c6d4dc0961cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs18\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "49c04f5316481c35467498144d01129a28da53f2f86c862f9f9ae06d1ab5d377"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs19\\body.10d",
+      "bytes": 875648,
+      "sha256": "233f0c25f99233ece4932fbe0d0127fbcd002ea0b772773c547e9915b77805d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs19\\heart.10d",
+      "bytes": 174016,
+      "sha256": "96e89f1efc251e694b5a9ccc7911a0971678fe3b6b586490b065dbd8a4b4e8a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs19\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "4b83d6fae5c377406709a73db5dce6b43f587ee285826b85615497303cace9a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs19\\right-lower-limb.10d",
+      "bytes": 445632,
+      "sha256": "03fb97e8c1d092282079d88d6535524b236da82229d618a96767096c98f5f08f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs19\\right-upper-limb.10d",
+      "bytes": 445632,
+      "sha256": "824718b7bda7eb58513bc1c9307f015e26daee1d84206c7ed8e09866557ea5dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs20\\body.10d",
+      "bytes": 875648,
+      "sha256": "eb266c29024b2e4c9e66007e667d2890087787ca1fcac2d714fa84342b725b63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs20\\heart.10d",
+      "bytes": 174016,
+      "sha256": "11834a5e15da8442f9d666289c4c7bbff6136af2d9cc738665c35c1d34f83cad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs20\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "e0d0ed83221bdd8fe77cce822a942bdc826a573b095f1628d3e39c5231a87b09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs21\\body.10d",
+      "bytes": 875648,
+      "sha256": "78155e53eada2d03d141e17b5c12063a69b970c546e2800f34071c3589b0337f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs21\\heart.10d",
+      "bytes": 174016,
+      "sha256": "b914bf0e69dfd053482afebff39c36e5c0f51a7c5ac85ff990b977d5e05875e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs21\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "843f3ddb2451a0c596872661e22ffe5f696588286da71895abc37e871b5379f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs22\\body.10d",
+      "bytes": 875648,
+      "sha256": "6636fe76ef0bd7f280f1e6ff551ab0f6166360b1f307cd86974337928fb6cc1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs22\\heart.10d",
+      "bytes": 174016,
+      "sha256": "2c16148cead1017ac89d97365ebda94a79dd5b1e2fc06311da0c76a03071db7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs22\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "254109403115a7d434bad35bbb8a7b8a5b046f64737945bdc734e4f308465a84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\chondrocranial-basal-plate.10d",
+      "bytes": 212032,
+      "sha256": "74efa5a5903630059ff6213356edaf06a9ba02696665628083c220c8fe7e88d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\heart.10d",
+      "bytes": 174016,
+      "sha256": "a5ae3edbe31535b853130ac03671e6a096f1cd37c620194ef431c7477aa8fb22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\left-foot.10d",
+      "bytes": 246656,
+      "sha256": "95225072c794e8ec855117d4909d2684b641cd65d6e0105900069441f7132702"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\left-hand.10d",
+      "bytes": 246656,
+      "sha256": "eb02a090063bcfe6a98e1a523bb41de2c19730d54e641d6bcaeb98c8e6e5435c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\left-lower-limb.10d",
+      "bytes": 445632,
+      "sha256": "d08266097adf6a26c124a4e03cdfa0a177434345927bcab98a7bcc4479c4c18b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\left-upper-limb.10d",
+      "bytes": 445632,
+      "sha256": "52ac751aaffb56b01a24f5b898b53c94135aed2f4475f472e704cbc21a05988a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\neural-vesicle-cast.10d",
+      "bytes": 306752,
+      "sha256": "735646e154d4df9b068bf4e2394e9d1f9fef44e5f286cb8d908ba660cd3c0f7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\pericardial-recess-cast.10d",
+      "bytes": 372864,
+      "sha256": "a5148fc425f55bb388f7125ee7d51a977e1fd7aae11d5fcf50b4c1ba35c06a11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\right-distal-femoral-trochlea-axial.10d",
+      "bytes": 319296,
+      "sha256": "040a9b57c58c5fb00eace7b93c8745328d0dfb26b6d3255d47b7ae2007130f45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\right-distal-femoral-trochlea.10d",
+      "bytes": 665216,
+      "sha256": "d3a427aef1c54e2a3e7168ded55b9b775d788ec8645831b2703006e2f80206a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\right-foot.10d",
+      "bytes": 246656,
+      "sha256": "17eb3e12c42e2b6d17f1ab0a73caa7f7d2dcb5f648f782f7efedb797fef9e3fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\right-hand.10d",
+      "bytes": 246656,
+      "sha256": "356caf4425ee4db15a66d96e94f434b21bdf01074753c8bb3f5363948b56f016"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\right-lower-limb.10d",
+      "bytes": 445632,
+      "sha256": "453bc96ace9bc3e6cf125c5c7344009862a1705e76ec49727fb5da03b1b4b232"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\observed-references\\cs23\\right-upper-limb.10d",
+      "bytes": 445632,
+      "sha256": "09779f9a6972ec60fa588c5bda0dd84cbf572a49d64694440b36e659c84b79eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\probe\\export\\cs23-neural-axis-cast.10d",
+      "bytes": 23104,
+      "sha256": "ea21d2e87aa0b363e7122e1c6a0f2ba5451abb290269c4566b36badb7317be3f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\probe\\export\\cs23-pericardial-coelomic-cast.10d",
+      "bytes": 26368,
+      "sha256": "dcee844e8b543b344a45031c8daa75fb236daed2d31a3f1549b22f838f8fd3f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\neural\\export\\human-carnegie-cs01-cs23-and-fetal-ga09-ga40-chronological-morphometric-reference-series-skl2.10d",
+      "bytes": 506048,
+      "sha256": "2c47c1076badb470cae14591c71848568cf67c8f8427226cc5214a67e518dfc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\neural\\export\\pre-rig-primary.10d",
+      "bytes": 502400,
+      "sha256": "e7d5086aaaff40bb74ad39466a301f652ebbac38e1ac25bf21e76a92011597d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\neural\\export\\cut-sources\\developmental-neural-axis-reference-lumen.10d",
+      "bytes": 502400,
+      "sha256": "e7d5086aaaff40bb74ad39466a301f652ebbac38e1ac25bf21e76a92011597d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\middle\\export\\stages\\cs07.10d",
+      "bytes": 141056,
+      "sha256": "36a5a7d27a281d0e075900eed490174476dbbdc963ecb76cc09cafaae783de8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\middle\\export\\stages\\cs08.10d",
+      "bytes": 141056,
+      "sha256": "c9a7d49ce7332420b3c18ecc2f193f09d3621855a51646ac0f0cafe07941012c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\middle\\export\\stages\\cs09.10d",
+      "bytes": 141056,
+      "sha256": "3d3a7ac5381647771cc9f1c3fdccff3d22120b8bbfdb44f74ebcc703b1f840e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\middle\\export\\stages\\cs10.10d",
+      "bytes": 141056,
+      "sha256": "f597beb642aca64cdc545cfdd073b494efe8fbe1d6dad34d81eefbf4c891f638"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\middle\\export\\stages\\cs11.10d",
+      "bytes": 141056,
+      "sha256": "6ab4ea07682075780fc69b74f01846929e01a09bc64df6d39f92d66fc777031e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\middle\\export\\stages\\cs12.10d",
+      "bytes": 141056,
+      "sha256": "65f3c440ee83ae2b24fcfb00e9482bce4a581578a70465a6f073f1a63fb8e940"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\middle\\export\\stages\\cs13.10d",
+      "bytes": 141056,
+      "sha256": "77a1d240d84f72b9f80981dac15969c67d737cb3d318cc91c8f22e14c10d3104"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\interpolation\\export\\interpolation\\ga14p5.10d",
+      "bytes": 38272,
+      "sha256": "6e7d3becbee67cc05a0396c57f8ac665deb268e60801b22342217558a45658a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\interpolation\\export\\interpolation\\ga24p5.10d",
+      "bytes": 45824,
+      "sha256": "06e6ebe4576e5ae80db167c4ef70133f90597a4297642805c9f6470f26a52491"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\interpolation\\export\\interpolation\\ga38p5.10d",
+      "bytes": 44736,
+      "sha256": "4486d9b98d64d22957d5a8629490a7939c4a2a1ac8efa9194f195fbe872e65c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\coelom\\export\\cut-sources\\developmental-visceral-coelomic-reference-lumen.10d",
+      "bytes": 736256,
+      "sha256": "eca12fe99f4bfccda5b4ef9873ae971d84466c92478549867f408fe441cb577e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-reduced\\export\\cut-sources\\cs12-axial-segmentation.10d",
+      "bytes": 264768,
+      "sha256": "26a89e3ad98e649622d399c4acd825dc76572a8773a6cea9d52f113bb0e73ba9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-reduced\\export\\dissection\\centrum-2.10d",
+      "bytes": 10112,
+      "sha256": "fcb939196b858b8a23c5a130b340948e792722b46e0f4f5d7744aa52f1edb35b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-reduced\\export\\dissection\\cs12-neural-channel-cast.10d",
+      "bytes": 9152,
+      "sha256": "1020c43c6fc7f878cd6143f89c752755082dfddc29e139737d969e15c823722e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-reduced\\export\\dissection\\cs12-paraxial-structure.10d",
+      "bytes": 21760,
+      "sha256": "c2b223bcbc2f19b20139edf4845209ab99a28aba68010305693c7b4f7e4351c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-reduced\\export\\dissection\\fetal-vertebral-cartilage-comparison.10d",
+      "bytes": 288192,
+      "sha256": "c335cd82b271bb4a9ed733dc58b9fcd49e122bff66673a0d06e7789ccbd5e620"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-reduced\\export\\dissection\\left-neural-arch-2.10d",
+      "bytes": 10176,
+      "sha256": "af19b4527f7816d0366c4b1b8cc919ad5970a2c4bbe452b5bcc3146a6423e95d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-reduced\\export\\dissection\\right-neural-arch-2.10d",
+      "bytes": 10176,
+      "sha256": "ccf773a46918dfb71a16b0e1c6ce59a0a5e048e0a242681afd0b9c812388f45e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-local\\export\\cut-sources\\cs12-axial-segmentation.10d",
+      "bytes": 500096,
+      "sha256": "6ff49614f2fdeeb6dd3eb17eaa5ee55697ea11d1a30eb36c619700b616da5d0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-local\\export\\dissection\\centrum-2.10d",
+      "bytes": 10112,
+      "sha256": "fcb939196b858b8a23c5a130b340948e792722b46e0f4f5d7744aa52f1edb35b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-local\\export\\dissection\\cs12-neural-channel-cast.10d",
+      "bytes": 15296,
+      "sha256": "ee860c3c0482c6e394e0f36ebe897fff55a60ed3a41c7f1bd3806eb22cf584c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-local\\export\\dissection\\cs12-paraxial-structure.10d",
+      "bytes": 72768,
+      "sha256": "8690f8ce6c4ac09f964d576979e6e53fa9bdb79730f17e1e6ce3a6f1c39628a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-local\\export\\dissection\\fetal-vertebral-cartilage-comparison.10d",
+      "bytes": 288192,
+      "sha256": "c335cd82b271bb4a9ed733dc58b9fcd49e122bff66673a0d06e7789ccbd5e620"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-local\\export\\dissection\\left-neural-arch-2.10d",
+      "bytes": 10176,
+      "sha256": "af19b4527f7816d0366c4b1b8cc919ad5970a2c4bbe452b5bcc3146a6423e95d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-local\\export\\dissection\\right-neural-arch-2.10d",
+      "bytes": 10176,
+      "sha256": "ccf773a46918dfb71a16b0e1c6ce59a0a5e048e0a242681afd0b9c812388f45e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial-geometry\\export\\wall.10d",
+      "bytes": 72768,
+      "sha256": "0d7cde3d0012d0e1ff134155153d5262877c7e10b32249793be3dd701a9aafdc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial\\export\\cut-sources\\cs12-axial-segmentation.10d",
+      "bytes": 656768,
+      "sha256": "10213f8a127d650091e71835b8baf021c6f014664095c132d03273a72d84e31c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial\\export\\dissection\\centrum-2.10d",
+      "bytes": 10112,
+      "sha256": "fcb939196b858b8a23c5a130b340948e792722b46e0f4f5d7744aa52f1edb35b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial\\export\\dissection\\cs12-neural-channel-cast.10d",
+      "bytes": 15296,
+      "sha256": "6e51498fb7b9c18f9556505cd844c5b4f5d064ed8bc67c4bf89698a219b55db6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial\\export\\dissection\\cs12-paraxial-structure.10d",
+      "bytes": 153408,
+      "sha256": "186663d32ddfa74359499e9a6af5906e254b5758bd0ddc9cf33f56e1d96ab256"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial\\export\\dissection\\fetal-vertebral-cartilage-comparison.10d",
+      "bytes": 288192,
+      "sha256": "c335cd82b271bb4a9ed733dc58b9fcd49e122bff66673a0d06e7789ccbd5e620"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial\\export\\dissection\\left-neural-arch-2.10d",
+      "bytes": 10176,
+      "sha256": "af19b4527f7816d0366c4b1b8cc919ad5970a2c4bbe452b5bcc3146a6423e95d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\axial\\export\\dissection\\right-neural-arch-2.10d",
+      "bytes": 10176,
+      "sha256": "ccf773a46918dfb71a16b0e1c6ce59a0a5e048e0a242681afd0b9c812388f45e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\9-13\\export\\stages\\ga09.10d",
+      "bytes": 32192,
+      "sha256": "0677272dab7ac7c132709704784730aa9297c7b568754bcc464ca6a171de3c8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\9-13\\export\\stages\\ga10.10d",
+      "bytes": 32192,
+      "sha256": "8f44c2dddf279a9486e6c7b733ef12b938d66e260f219c35269c1c0259ff44a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\9-13\\export\\stages\\ga11.10d",
+      "bytes": 32192,
+      "sha256": "5a2def67cc55c261cf0d5d3a5a16b86ae73b5700b4756078bd8590c5e71fe28a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\9-13\\export\\stages\\ga12.10d",
+      "bytes": 32192,
+      "sha256": "bd6e466362802e6e8ac74019c79068eb0866c748604dc31b360cfe53055d4e3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\9-13\\export\\stages\\ga13.10d",
+      "bytes": 32192,
+      "sha256": "28fa7a24687fd3823f625f5571fa61a8a9ba210aa5d4a57decec5d40117a20f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\biometry\\ga32-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "fc4df624a71ec51336900b598ffcc84f6d531e94752a16d12efb4eff86526840"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\biometry\\ga33-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "d70c84badc54fa8891d146c0d476db85054f698a140f35cffb0aa61ce67aa6fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\biometry\\ga34-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "5a14d1d7b9a418bae62a48acc3cd3bb9b1bd3a5c0aa2a05947a1ce3c38d5ed77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\biometry\\ga35-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "fbeb5a45523c40edebef38cd9e43e26870e30ecb86156bb27ec4ff9d090ba4ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\biometry\\ga36-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "5505be31782dee97f08efa80aa9b09023bfa2a4cf9b34e5b5d404185108d0334"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\biometry\\ga37-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "4cd0d80485b52a6f299727728053d3c9036edd8e1c0f9572f87675bef0eed22d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\biometry\\ga38-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "a623305ea4d266822fb178db437d28de2a476d8733718dde189a0d780f72527f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\biometry\\ga39-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "c7df219c7b232c523bca942f58b88c526710993765eda1008aecd5c595ea4438"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\biometry\\ga40-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "70b591430f73e90efe71363d8dfed52391dffad49d317262ad1953f9d86cd56f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\stages\\ga32.10d",
+      "bytes": 44736,
+      "sha256": "d7ec925f6752269844f69191ec1e4413d1c8b35990ddb6def331abb41eccfb72"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\stages\\ga33.10d",
+      "bytes": 44480,
+      "sha256": "3572985b9cdd3bcfc03ac0eb5b2425c5c1b7958b4ba1a9cdf4eb9796edb9f92e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\stages\\ga34.10d",
+      "bytes": 44480,
+      "sha256": "9bf70d8edab5fe3faad6964c8b9717d88a32c2f78e46d17e1541968f2784ef60"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\stages\\ga35.10d",
+      "bytes": 44736,
+      "sha256": "025507c9caf77cbffae3c64cb8081d62dee9f572f4ce96bca87a156c253c101f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\stages\\ga36.10d",
+      "bytes": 44736,
+      "sha256": "457123f7e540854be2bc3538cddb5eb8d7e0e3454d3fa996f4367cd091cfb400"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\stages\\ga37.10d",
+      "bytes": 44736,
+      "sha256": "e93b04f4ad835c5accdc02f0683699685cb45bed6061ccb6b06f2c40eeb01fa3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\stages\\ga38.10d",
+      "bytes": 44736,
+      "sha256": "2d32d18d0df40644f1a14ef79a532af7b29eb1d02e938e805e51e0301cfccfae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\stages\\ga39.10d",
+      "bytes": 44736,
+      "sha256": "7f01cab11a6e77c65e65726b1ab7687f2405bb7853ea0c56ca55c50e8997861c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\32-40\\export\\stages\\ga40.10d",
+      "bytes": 44736,
+      "sha256": "b4b1cd7aa5ad03817c377d703a970ffcf883d965497fc5fa4d21008b9a401676"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\biometry\\ga23-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "ffd344f8d6c2864b346de8b16e012b0ce0abd6511f5365276799dcf83c3fcd9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\biometry\\ga24-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "4f0fadb225afcb97723cc49ba3490256584892e5b820ff10272d166b9b8b3a38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\biometry\\ga25-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "d3915b05703c978f5884e831e2273786f7b7734c6c67b24a7cc6fdc700b20d0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\biometry\\ga26-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "3d2fc41b4ca91a7444b2a069de392b3611a033505f475828937cd821e4fdf9a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\biometry\\ga27-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "d70c314fb0efbd20c890433ea3c7685ed748bb1632a176a2114f7c3a324f5860"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\biometry\\ga28-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "530987d457b1831645745c3b024328b86836f12c31b1d7efb1b27cdbf0dd3ad6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\biometry\\ga29-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "947bc907f1987dbab898a62141eb21371b5c7e230f3590c1059de54686b87432"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\biometry\\ga30-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "29eecc4d22b136da842fed53a5ff3d869582d12209a434541128d1a6ae4d9088"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\biometry\\ga31-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "977f7c5ad8cd0b511bba5a1be334161eebbab555f447bd8ba322e46afcf94ac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\stages\\ga23.10d",
+      "bytes": 47168,
+      "sha256": "3253a5295635baa654c1c99dd550aefec1fe0de3ac492c1928610e6f8590563e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\stages\\ga24.10d",
+      "bytes": 45824,
+      "sha256": "77171c740f0601206345bc7319ad1558f5597512676f50165fa6e9dee31f1440"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\stages\\ga25.10d",
+      "bytes": 45568,
+      "sha256": "4c1c2b4c82c9eed705661c54666dd225c198e5fba362ec42579abcaf35ce4376"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\stages\\ga26.10d",
+      "bytes": 44992,
+      "sha256": "5e1baabd65e987ca5ff973b1ffc7af7c03a90bb1bbc381739ed2a8d0cabb283c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\stages\\ga27.10d",
+      "bytes": 45312,
+      "sha256": "2ac1412945c2e12b2cdb6535ea59a1f9bf700c86bc7db65e1019bc152d9972ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\stages\\ga28.10d",
+      "bytes": 44992,
+      "sha256": "e0e8fcd1ce1fd5fa918e524738dbef26d807ed3cdd3107badd02f3f25bd1baed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\stages\\ga29.10d",
+      "bytes": 44992,
+      "sha256": "87d18b1be83a2f6a3150c04949a15da65b3637215c8465ee8c7eaae5c384d98e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\stages\\ga30.10d",
+      "bytes": 44736,
+      "sha256": "2d4caa03015744445dc9c2d33f17212093d1e5113645375177e2fedfb9edd72a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\23-31\\export\\stages\\ga31.10d",
+      "bytes": 44736,
+      "sha256": "8e8250f4ddb3c8a3887bdc586e050776d9d155f7083e4ebab35751bce0d7b09f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\biometry\\ga14-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "38a94cf960af2ad2af7d9ffbfdbfc8ab3e5f2accb7af13626f0185145db1223c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\biometry\\ga15-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "87fe39467567accbc902581895e806a3869a76f08cd3ed88152625ad1e4d1933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\biometry\\ga16-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "45044d4d2192b47a0051a13bb27c21fc33e74d9e1be476d1cb084e73b24cb869"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\biometry\\ga17-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "90cd550451f109016d3bf5941707c10c0ba775be90e34f68edb6b806a75ce970"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\biometry\\ga18-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "a930e7dd91bab6290de727307dee12daf936f8afb686d8eb3df11f721710cd86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\biometry\\ga19-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "7fc76b74b7cd632f2be8bb196e47bf2ca9743c6fb1e22cb911e78ae979b58e3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\biometry\\ga20-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "17f277f01be67f65008a4d70c6193517b1b1c7f36a740cc87691ad01a396950e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\biometry\\ga21-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "775ddd0dec5a7cb9b20e233e5c8bee9e29c8971091a63bb86d8ad1789fb02b51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\biometry\\ga22-femoral-diaphysis.10d",
+      "bytes": 13952,
+      "sha256": "1145936f8ca91432f64ec270801cd53686fa02e764116a1cf8d6515b9b445f18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\stages\\ga14.10d",
+      "bytes": 38272,
+      "sha256": "3e11430fccf6d59bff61e4dcb67fca432cab060f9f755b86147f67866c35df10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\stages\\ga15.10d",
+      "bytes": 38272,
+      "sha256": "f433443ea779d61ffd4e554dfba82a5592a667f2090f0e23e1b3f2e2e99c6fc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\stages\\ga16.10d",
+      "bytes": 38272,
+      "sha256": "6993b7aff32e6113ad3b94a07c8ebd9d7e0e4c231536cd1071622120d67dd6bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\stages\\ga17.10d",
+      "bytes": 38272,
+      "sha256": "70dfec1b0e192264a64b6f872ff690ad5df95f25db691c78e60baf68e6c00958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\stages\\ga18.10d",
+      "bytes": 40704,
+      "sha256": "90124760a4173391f350dd44f025795ca0946b8e63bb44e9dce68362d0388453"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\stages\\ga19.10d",
+      "bytes": 43968,
+      "sha256": "74c83721f349d41f6a33f307a717ee05878afdcdc0268e53b4be3d11a6c6f13f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\stages\\ga20.10d",
+      "bytes": 47424,
+      "sha256": "491cb28bc48d5fede3909ae019f352492d4286a8eda1897be2dcac09efb0e95f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\stages\\ga21.10d",
+      "bytes": 50432,
+      "sha256": "733630937161dbe8b462353dc230ecb78cb94da27d12b41bec5099d9d860abf1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\14-22\\export\\stages\\ga22.10d",
+      "bytes": 48768,
+      "sha256": "c09f411c1a711ec69aa311d65fa4e2d69b5b8a209b932c923b30fa6ff2f339b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\superseded-semantic-before-shape-analogue\\element.q42",
+      "bytes": 34909,
+      "sha256": "169953d9a5486eda9bea79f381ab5e9bf6d4d393f4b3ba179b2974a9eece40ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\superseded-semantic-before-shape-analogue\\human-carnegie-cs01-cs23-and-fetal-ga09-ga40-chronological-morphometric-reference-series-skl2.q42",
+      "bytes": 34909,
+      "sha256": "25ae62dc21da7e8e5a1baaba398446db31294de929ab4716bed22273755ab682"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 35023,
+      "sha256": "93cad6b94430e0d9ee2bbcd6416208db909a8696fe86070ea6f4138aeda4752f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\semantics\\human-carnegie-cs01-cs23-and-fetal-ga09-ga40-chronological-morphometric-reference-series-skl2.q42",
+      "bytes": 35023,
+      "sha256": "4ef8ab1b0f3be4cb51cbee3dbecc34a4ce5e9dca42bd221ed16752114fb442a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\sections\\midsagittal-crown-rump-chronology.json",
+      "bytes": 1268,
+      "sha256": "7795f7dcade40cb41e7d3ddeae182fc90b97f2936a7c496ff7497b6025812948"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\neural\\export\\sections\\midsagittal-crown-rump-chronology.json",
+      "bytes": 1268,
+      "sha256": "7795f7dcade40cb41e7d3ddeae182fc90b97f2936a7c496ff7497b6025812948"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\review\\exact-coronal-control.json",
+      "bytes": 209680,
+      "sha256": "8cb142187c08b7a5de7496675442953cc6376db82fedf444b233f58fa3d5053b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\strict\\export\\sections\\coronal-coelomic-partition-oblique-cs23.json",
+      "bytes": 1296,
+      "sha256": "88ae616b6f92344bedeb40ed60578b9a4ecf8ce7afc946db143fb91f166e68c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2\\canonical\\native\\coelom\\export\\sections\\coronal-coelomic-partition-oblique-cs23.json",
+      "bytes": 1296,
+      "sha256": "88ae616b6f92344bedeb40ed60578b9a4ecf8ce7afc946db143fb91f166e68c5"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

@@ -1,0 +1,9 @@
+{
+  "job": "DEV-STAGES",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:stages:human-carnegie-cs01-cs23-and-fetal-ga09-ga40-chronological-morphometric-reference-series-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The retained chronological portfolio spans Carnegie CS01\u2013CS23 and fetal GA09\u2013GA40 through discrete morphometric teaching references.",
+  "openScope": "Specimen-level dating, continuous donor trajectories and expert developmental applicability remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave67\\dev-stages-chronology-r2"
+}
